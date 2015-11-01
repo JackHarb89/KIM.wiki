@@ -31,7 +31,9 @@ We need the following rooms for the story:
 * 5. Botanic Lab: Pretty big and with space for more then 1 or 2 puzzles
 * 6. Docking Gate/Escape Pod: Pretty small room, this gets launched with the player inside at the end of the game
 
-The following rooms function can be choosen by the puzzle designer:
+The following rooms function can be chosen by the puzzle designer:
 
 * 3. -
 * 4. -
+
+_-> make sketch of the whole spaceship room distribution and a detailed sketch for room 2. Sleeping Quarter with alle needed assets and their position (Markus&Marcel)_
