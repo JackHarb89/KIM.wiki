@@ -1,9 +1,9 @@
 ### **Date** 29.10.2015  16:30 - 18:00
 
 ### **Agenda**
-Streamline Story
-Clarify Art Goals for Gate 1
-Clarify rooms needed for the story
+* Streamline Story
+* Clarify Art Goals for Gate 1
+* Clarify rooms needed for the story
 
 
 ### **Participants**
@@ -43,3 +43,15 @@ _-> make sketch of the whole spaceship room distribution and a detailed sketch f
 We need to find a working Pipeline from Story/puzzle-idea to final playable scene which involves Game Designers, Level Designers, Artists and the Story guy.
 
 _-> develop pipeline in a meeting (Darius)_
+
+**What are the Story Tasks for Gate 1?**
+
+_->Write script sketch (marc)_
+_->write character sheets (marc)_
+_->cast player voice actor (darius&marc)_
+_->write dialogue for room 1 (marc&marcel)_
+_->Brief Actress (marc&marcel)_
+_->organize uniform (darius)_
+_->organize greenscreen/cam/light (marc&darius)_
+_->record dialogue video (marc)_
+_->record dialogue audio (marc)_
