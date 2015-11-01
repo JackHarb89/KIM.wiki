@@ -47,11 +47,19 @@ _-> develop pipeline in a meeting (Darius)_
 **What are the Story Tasks for Gate 1?**
 
 _->Write script sketch (marc)_
+
 _->write character sheets (marc)_
+
 _->cast player voice actor (darius&marc)_
+
 _->write dialogue for room 1 (marc&marcel)_
+
 _->Brief Actress (marc&marcel)_
+
 _->organize uniform (darius)_
+
 _->organize greenscreen/cam/light (marc&darius)_
+
 _->record dialogue video (marc)_
+
 _->record dialogue audio (marc)_
