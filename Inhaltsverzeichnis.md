@@ -24,15 +24,11 @@
   3.2 Puzzlelist  
 
 ####Art
-1.0 Artbible
-
-2.0 Assetlist
-
-2.1 Gamplay Assets
-
-2.2 Story Assets
-
-2.3 Props
-
-2.4 Ship Structures
+1. Artbible  
+   1.1 Art Rulee 
+1. Assetlist  
+   2.1 Gamplay Assets  
+   2.2 Story Assets  
+   2.3 Props  
+   2.4 Ship Structures  
 
