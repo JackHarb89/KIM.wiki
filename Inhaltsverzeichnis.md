@@ -19,8 +19,8 @@
    2.2 Controlls  
 1. Level  
   3.1 Roomlist   
-      3.1.1 [https://github.com/JackHarb89/KIM/wiki/_new#cryo-bereich](Cryo Bereich)  
-      3.1.2 [https://github.com/JackHarb89/KIM/wiki/Level#energie-raum](Energie Raum)  
+      3.1.1 [Cryo Bereich](https://github.com/JackHarb89/KIM/wiki/Level#cryo-bereich)  
+      3.1.2 [Energie Raum](https://github.com/JackHarb89/KIM/wiki/Level#energie-raum)  
   3.2 Puzzlelist  
 
 ####Art
@@ -35,5 +35,4 @@
 2.3 Props
 
 2.4 Ship Structures
-
 
