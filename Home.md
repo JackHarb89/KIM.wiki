@@ -24,9 +24,13 @@
 1.0 Artbible
 
 2.0 Assetlist
+
 2.1 Gamplay Assets
+
 2.2 Story Assets
+
 2.3 Props
+
 2.4 Ship Structures
 
 
