@@ -21,22 +21,17 @@
   3.1 Roomlist   
       3.1.1 [Cryo Bereich](https://github.com/JackHarb89/KIM/wiki/Level#cryo-bereich)  
       3.1.2 [Energie Raum](https://github.com/JackHarb89/KIM/wiki/Level#energie-raum)  
-      3.1.3 Level Skizzen  
+      3.1.3 [Botanischer Garten](https://github.com/JackHarb89/KIM/wiki/Level/_edit#botanischer-garten)
   3.2 Puzzlelist  
-      
+  3.3 Level Skizzen 
+      3.3.1 [Space Ship](https://github.com/JackHarb89/KIM/wiki/3.4-Level-Skizzen#space-ship)  
+
+
 ### Art
 1. [Artbible](https://docs.google.com/document/d/1cOAeDXcxnJEm3_KP9Pv4qMbBCu0veYf04pAbRWkaMzI/edit#heading=h.pgjxfy8b0wu9)   
 1. Assetlist  
    2.1 Gamplay Assets  
    2.2 Story Assets  
    2.3 Props  
-   2.4 Ship Structures 
-
-#### Production Lists
-1. Assetlist  
-   2.1 Gamplay Assets  
-   2.2 Story Assets  
-   2.3 Props  
-   2.4 Ship Structures 
-1. [Product Backlog](https://docs.google.com/spreadsheets/d/1A-OCiYs4ibWBDf-V4LJ_ADd07VlgqLwQAz2U0oKSoh0/edit#gid=0) 
+   2.4 Ship Structures  
 
