@@ -20,9 +20,11 @@
 1. Level  
   3.1 Roomlist   
       3.1.1 [Cryo Bereich](https://github.com/JackHarb89/KIM/wiki/Level#cryo-bereich)  
+      3.1.2 Level Skizzen  
   3.2 Puzzlelist  
       3.2.1 [Energie Raum](https://github.com/JackHarb89/KIM/wiki/Level#energie-raum)  
-#### Art
+
+### Art
 1. [Artbible](https://docs.google.com/document/d/1cOAeDXcxnJEm3_KP9Pv4qMbBCu0veYf04pAbRWkaMzI/edit#heading=h.pgjxfy8b0wu9)   
 1. Assetlist  
    2.1 Gamplay Assets  
