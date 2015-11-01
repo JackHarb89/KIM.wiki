@@ -37,3 +37,9 @@ The following rooms function can be chosen by the puzzle designer:
 * 4. -
 
 _-> make sketch of the whole spaceship room distribution and a detailed sketch for room 2. Sleeping Quarter with alle needed assets and their position (Markus&Marcel)_
+
+**How do we make the Puzzles and the dialogues feel as a single experience and not like puzzle with story in between?**
+
+We need to find a working Pipeline from Story/puzzle-idea to final playable scene which involves Game Designers, Level Designers, Artists and the Story guy.
+
+_-> develop pipeline in a meeting (Darius)_
