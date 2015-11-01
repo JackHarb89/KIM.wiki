@@ -24,7 +24,7 @@
   3.2 Puzzlelist  
 
 ####Art
-1. Artbible  
+1. [Artbible](https://docs.google.com/document/d/1cOAeDXcxnJEm3_KP9Pv4qMbBCu0veYf04pAbRWkaMzI/edit#heading=h.pgjxfy8b0wu9)  
    1.1 Art Rulee 
 1. Assetlist  
    2.1 Gamplay Assets  
