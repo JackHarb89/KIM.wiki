@@ -54,7 +54,7 @@ _->cast player voice actor (darius&marc)_
 
 _->write dialogue for room 1 (marc&marcel)_
 
-_->Brief Actress (marc&marcel)_
+_->Brief Actress (marc&darius)_
 
 _->organize uniform (darius)_
 
