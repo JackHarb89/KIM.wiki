@@ -2,9 +2,9 @@
 ## Design
 #### Vision
 1. [Vision Statement](https://github.com/JackHarb89/KIM/wiki/Vision#vision-statement)
-1. [Facts](https://github.com/JackHarb89/KIM/wiki/Vision/804fe0496877b7ec69b9059d3182357bcf7abea9#facts)
-1. [Three Minutes of Gameplay](https://github.com/JackHarb89/KIM/wiki/Vision/804fe0496877b7ec69b9059d3182357bcf7abea9#three-minutes-of-gameplay)
-1. [Unique Selling Points](https://github.com/JackHarb89/KIM/wiki/Vision/804fe0496877b7ec69b9059d3182357bcf7abea9#unique-selling-points)  
+1. [Facts](https://github.com/JackHarb89/KIM/wiki/Vision#facts)
+1. [Three Minutes of Gameplay](https://github.com/JackHarb89/KIM/wiki/Vision#three-minutes-of-gameplay)
+1. [Unique Selling Points](https://github.com/JackHarb89/KIM/wiki/Vision#unique-selling-points)  
 
 #### Story
 2. [Story Outliner](https://github.com/JackHarb89/KIM/wiki/Story#story-outliner)
