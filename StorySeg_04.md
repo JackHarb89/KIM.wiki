@@ -11,6 +11,6 @@
  
  _*Thomas has to remove the data storage device exclusively reserved for this specific data from the terminal and connect it to his personal system._  
  
-To be able to follow the detailed instructions of Kimberly, Thomas takes down notes. 
+To be able to follow the detailed instructions of Kimberly, Thomas takes down notes.   
 **T**: Thomas is now optimistic that he may prevail against K.I.M. and grateful for the videos of his wife, he is also certain that their relationship issues can be worked out  
 
