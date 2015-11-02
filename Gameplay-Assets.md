@@ -1,1 +1,1 @@
-Hier bitte nur Gameplay relevante Assets rein tun.
+# Gameplay Assets
