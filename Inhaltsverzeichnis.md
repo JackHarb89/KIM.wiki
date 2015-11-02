@@ -9,7 +9,7 @@
 #### Story
 2. [Story Outliner](https://github.com/JackHarb89/KIM/wiki/Story#story-outliner)
 1. Plot
-1. Characters  
+1. [Character](https://github.com/JackHarb89/KIM/wiki/Character#3-character)  
    3.1 Dialogs
 
 ####Gameplay
