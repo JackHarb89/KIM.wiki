@@ -22,7 +22,7 @@
   3.3 [Level Skizzen](https://github.com/JackHarb89/KIM/wiki/Level-Skizzen#level-skizzen) 
 
 
-### Art
+## Art
 1. [Artbible](https://github.com/JackHarb89/KIM/wiki/Art-Bible#art-bible-kim)   
 1. Assetlist  
    2.1 [Gamplay Assets](https://github.com/JackHarb89/KIM/wiki/Gameplay-Assets#gameplay-assets)  
