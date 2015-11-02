@@ -28,10 +28,10 @@
 
 
 ### Art
-1. [Artbible](https://docs.google.com/document/d/1cOAeDXcxnJEm3_KP9Pv4qMbBCu0veYf04pAbRWkaMzI/edit#heading=h.pgjxfy8b0wu9)   
+1. [Artbible](https://github.com/JackHarb89/KIM/wiki/Art-Bible#art-bible-kim)   
 1. Assetlist  
-   2.1 Gamplay Assets  
-   2.2 Story Assets  
+   2.1 [Gamplay Assets](https://github.com/JackHarb89/KIM/wiki/Gameplay-Assets#gameplay-assets)  
+   2.2 [Story Assets](https://github.com/JackHarb89/KIM/wiki/Story-Assets#story-assets)  
    2.3 Props  
    2.4 Ship Structures  
 
