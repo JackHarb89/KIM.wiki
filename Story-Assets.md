@@ -1,1 +1,1 @@
-Hier bitte nur Story relevante Assets.
+# Story Assets
