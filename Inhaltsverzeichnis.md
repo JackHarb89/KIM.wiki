@@ -19,7 +19,7 @@
    2.2 Controlls  
 1. Level  
   3.1 Roomlist   
-      3.1.1 [Cryo Bereich](https://github.com/JackHarb89/KIM/wiki/Level#cryo-bereich)  
+      3.1.1 [Living Room](https://github.com/JackHarb89/KIM/wiki/Roomlist#living-room)  
       3.1.2 [Energie Raum](https://github.com/JackHarb89/KIM/wiki/Level#energie-raum)  
       3.1.3 [Botanischer Garten](https://github.com/JackHarb89/KIM/wiki/Level/_edit#botanischer-garten)  
   3.2 Puzzlelist  
