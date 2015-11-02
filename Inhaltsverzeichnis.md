@@ -27,6 +27,6 @@
 1. Assetlist  
    2.1 [Gamplay Assets](https://github.com/JackHarb89/KIM/wiki/Gameplay-Assets#gameplay-assets)  
    2.2 [Story Assets](https://github.com/JackHarb89/KIM/wiki/Story-Assets#story-assets)  
-   2.3 Props  
-   2.4 Ship Structures  
+   2.3 [Props](https://github.com/JackHarb89/KIM/wiki/Props#props)  
+   2.4 [Ship Structure](https://github.com/JackHarb89/KIM/wiki/Ship-Structures#ship-structures)  
 
