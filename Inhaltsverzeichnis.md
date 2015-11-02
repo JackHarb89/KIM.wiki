@@ -18,13 +18,9 @@
    2.1 Interface Images    
    2.2 Controlls  
 1. Level  
-  3.1 Roomlist   
-      3.1.1 [Living Room](https://github.com/JackHarb89/KIM/wiki/Roomlist#living-room)  
-      3.1.2 [Energie Raum](https://github.com/JackHarb89/KIM/wiki/Level#energie-raum)  
-      3.1.3 [Botanischer Garten](https://github.com/JackHarb89/KIM/wiki/Level/_edit#botanischer-garten)  
-  3.2 Puzzlelist  
-  3.3 Level Skizzen 
-      3.3.1 [Space Ship](https://github.com/JackHarb89/KIM/wiki/3.4-Level-Skizzen#space-ship)  
+  3.1 [Roomlist](https://github.com/JackHarb89/KIM/wiki/Roomlist#roomlist)
+  3.2 [Puzzlelist](https://github.com/JackHarb89/KIM/wiki/Puzzlelist#puzzlelist)  
+  3.3 [Level Skizzen](https://github.com/JackHarb89/KIM/wiki/Level-Skizzen#level-skizzen) 
 
 
 ### Art
