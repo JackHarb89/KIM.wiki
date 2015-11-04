@@ -14,24 +14,20 @@ The door opens when the player finds a way to restore power to the door.
 Puzzle 1.1:
 The player needs to locate an Object in the room in order to pry open the console by the door and gain access to the electronics and restore power.    
 
-**Assets needed:**#2 - Door Control  
+**Assets needed:** #2 - Door Control  
 The cover of the console needs to be removed with the Object to gain access.
-inside looks a bit like a motherboard no cables. 
+Note inside looks a bit like a motherboard no cables. 
    
-**Assets needed:**#3 - Object      
-Ein bewegliches Objekt wie ein Messer, Rasierklinge oder Kreditkarte um das Verdeck zu öffnen.
+**Assets needed:** #3 - Object      
+The Player needs to locate an sharp object like a razor, knife, screwdriver or crowbar to open the console. 
 
-**Assets needed:**  #4 - Battery:  
-Die Batterie, die der Spieler durch den Walk-Man/ Ghettoblaster bekommen hat um diese an den Kabeln anzuschließen und die Tür zu öffnen.    
+**Assets needed:**  #7 - Storage-Locker:  
+The player now needs to find a way to power the console. In the Storage-Locker there will be a Walk-Man/ Ghettoblaster which will contain the batteries need to restore power. 
 
-Puzzle 1.2:
-Jetzt wird eine kleine Energiequelle benötigt um mit den Kabeln ein Kurzschluss zu erzeugen und die Tür zu öffnen.
-Die Energiequelle ist ein WalkMan/Ghettoblaster, der sich im Raum in einem Kasten/Schublade etc. befindet.
-Die Batterie muss vom Gerät entfernt werden und wird an der Konsole der Tür angeschlossen, sodass die Tür nur mehr mit einer Aktion zu öffnen ist.  
+**Assets needed:** #4 - Battery:  
+Batteries that are gained from investigating the Walk-Man/ Ghettoblaster     
 
+**Assets needed:**  #5 - Walk-Man/ Ghettoblaster:  
+A 3D object that the player will need to rotate to locate the batteries need to solve the puzzle.  
 
-**Benötigte Assets:**  #5 - Walk-Man/ Ghettoblaster:  
-ein bewegliches Objekt, wo sich die Batterie befindet. Wenn der Spieler das Objekt untersucht und das Objekt in der richtigen Position  
-
-**Benötigte Assets:**  #7 - Clothes-Locker:  
-Im Spint befindet sich der Walk-Man/ Ghettoblaster, den der Spieler erst finden muss.  
+  
