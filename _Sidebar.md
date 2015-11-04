@@ -1,10 +1,7 @@
 #### 1.Vision
 1.1 [Vision Statement](https://github.com/JackHarb89/KIM/wiki/Vision#vision-statement)
-
 1.2 [Facts](https://github.com/JackHarb89/KIM/wiki/Vision#facts)
-
 1.3 [Three Minutes of Gameplay](https://github.com/JackHarb89/KIM/wiki/Vision#three-minutes-of-gameplay)
-
 1.4 [Unique Selling Points](https://github.com/JackHarb89/KIM/wiki/Vision#unique-selling-points)  
 
 #### 2.Story
