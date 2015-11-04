@@ -14,11 +14,14 @@ The door opens when the player finds a way to restore power to the door.
 Puzzle 1.1:
 The player needs to locate an Object in the room in order to prie open the console by the door and gain access to the electronics and restore power.    
 
-**Assets needed:**#2 - Door Control    
-Das Verdeck der Konsole muss geöffnet werden um die battarien  zu instaliren um die tur mit strom zu versorgen.   
-**Assets needed:**#4 - Object      
+**Assets needed:**#2 - Door Control  
+The cover of the console needs to be removed with the Object to gain access.
+inside looks a bit like a motherboard no cables. 
+   
+**Assets needed:**#3 - Object      
 Ein bewegliches Objekt wie ein Messer, Rasierklinge oder Kreditkarte um das Verdeck zu öffnen.
-**Assets needed:**  #8 - Battery:  
+
+**Assets needed:**  #4 - Battery:  
 Die Batterie, die der Spieler durch den Walk-Man/ Ghettoblaster bekommen hat um diese an den Kabeln anzuschließen und die Tür zu öffnen.    
 
 Puzzle 1.2:
@@ -29,5 +32,6 @@ Die Batterie muss vom Gerät entfernt werden und wird an der Konsole der Tür an
 
 **Benötigte Assets:**  #5 - Walk-Man/ Ghettoblaster:  
 ein bewegliches Objekt, wo sich die Batterie befindet. Wenn der Spieler das Objekt untersucht und das Objekt in der richtigen Position  
+
 **Benötigte Assets:**  #7 - Clothes-Locker:  
 Im Spint befindet sich der Walk-Man/ Ghettoblaster, den der Spieler erst finden muss.  
