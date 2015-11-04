@@ -16,7 +16,7 @@ The player needs to locate an Object in the room in order to prie open the conso
 
 **Assets needed:**#2 - Door Control    
 Das Verdeck der Konsole muss geöffnet werden um die battarien  zu instaliren um die tur mit strom zu versorgen.   
-**Benötigte Assets:**#4 - Object      
+**Assets needed:**#4 - Object      
 Ein bewegliches Objekt wie ein Messer, Rasierklinge oder Kreditkarte um das Verdeck zu öffnen.  
 
 Puzzle 1.2:
@@ -24,8 +24,7 @@ Jetzt wird eine kleine Energiequelle benötigt um mit den Kabeln ein Kurzschluss
 Die Energiequelle ist ein WalkMan/Ghettoblaster, der sich im Raum in einem Kasten/Schublade etc. befindet.
 Die Batterie muss vom Gerät entfernt werden und wird an der Konsole der Tür angeschlossen, sodass die Tür nur mehr mit einer Aktion zu öffnen ist.  
 
-**Benötigte Assets:**  #3 - Cabel:  
-Die Kabel sind zu sehen nachdem das Verdeck geöffnet wurde. An dieser wird dann die Batterie angehängt um Strom zu erzeugen und die Tür zu öffnen.  
+
 **Benötigte Assets:**  #5 - Walk-Man/ Ghettoblaster:  
 ein bewegliches Objekt, wo sich die Batterie befindet. Wenn der Spieler das Objekt untersucht und das Objekt in der richtigen Position  
 **Benötigte Assets:**  #7 - Clothes-Locker:  
