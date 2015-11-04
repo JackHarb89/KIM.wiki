@@ -15,9 +15,10 @@
 3.2 [Interface Images](https://github.com/JackHarb89/KIM/wiki/Interface-Images#interace-images)      
 3.3 [Controlls](https://github.com/JackHarb89/KIM/wiki/Controlls#controlls)  
 3.4 Level  
-  3.4.1 [Roomlist](https://github.com/JackHarb89/KIM/wiki/Roomlist#roomlist)  
-  3.4.2 [Puzzlelist](https://github.com/JackHarb89/KIM/wiki/Puzzlelist#puzzlelist)  
-  3.4.3 [Level Skizzen](https://github.com/JackHarb89/KIM/wiki/Level-Skizzen#level-skizzen) 
+  3.4.2 [Schiffsübersicht](https://github.com/JackHarb89/KIM/wiki/Raumschiff:-%C3%9Cbersicht)  
+  3.4.2 [Roomlist](https://github.com/JackHarb89/KIM/wiki/Roomlist#roomlist)  
+  3.4.3 [Puzzlelist](https://github.com/JackHarb89/KIM/wiki/Puzzlelist#puzzlelist)  
+  3.4.4 [Level Skizzen](https://github.com/JackHarb89/KIM/wiki/Level-Skizzen#level-skizzen) 
 
 ## 4. Art
 4.1 [Artbible](https://github.com/JackHarb89/KIM/wiki/Art-Bible#art-bible-kim)   
