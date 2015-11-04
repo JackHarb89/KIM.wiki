@@ -6,7 +6,7 @@ The Player awakens from Hibernation, K.I.M has activated the warning sirens and 
 **Objective: Find a way to escape your quarters!** 
 
 Puzzle 1.0:
-Ohne Strom lässt sich die Tür aus der Kajüte nicht öffnen.  
+Without power the player can't open the door.  
 
 **Benötigte Assets:** #1 - Door  
 Die Tür lässt sich öffnen wenn das Puzzle gelöst wurde.  
