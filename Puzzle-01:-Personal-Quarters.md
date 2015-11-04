@@ -1,4 +1,4 @@
-# 1. Puzzle
+Puzzle 01: Personal Quarters
 
 **Story:**   
 The Player awakens from Hibernation, K.I.M has activated the warning sirens and is currently announcing warnings over the PA system. The ship has lost power due to technical problems and several malfunctioning systems.  
