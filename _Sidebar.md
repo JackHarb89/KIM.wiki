@@ -11,7 +11,7 @@
 2.4 [Story Seg List](https://github.com/JackHarb89/KIM/wiki/Story-Seg-List#story-seg-list)<br>
 
 #### 3.Gameplay
-3.1 [Gameloop](https://github.com/JackHarb89/KIM/wiki/Gameloop#gameloop)
+3.1 [Gameloop](https://github.com/JackHarb89/KIM/wiki/Gameloop#gameloop)<br>
 3.2 [Interface Images](https://github.com/JackHarb89/KIM/wiki/Interface-Images#interace-images)      
 3.3 [Controlls](https://github.com/JackHarb89/KIM/wiki/Controlls#controlls)  
 3.4 Level  
