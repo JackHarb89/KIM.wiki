@@ -12,7 +12,7 @@ Without power the player can't open the door.
 The door opens when the player finds a way to restore power to the door.  
 
 Puzzle 1.1:
-The player needs to locate an Object in the room in order to prie open the console by the door and gain access to the electronics and restore power.    
+The player needs to locate an Object in the room in order to pry open the console by the door and gain access to the electronics and restore power.    
 
 **Assets needed:**#2 - Door Control  
 The cover of the console needs to be removed with the Object to gain access.
