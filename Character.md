@@ -1,4 +1,4 @@
-# **3. Character**
+# **Character**
 
 1. **Thomas(Protagonist)**  
 Mission Specialist (Botany Expert and navigator);
