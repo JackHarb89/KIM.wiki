@@ -1,7 +1,10 @@
 #### 1.Vision
 1.1 [Vision Statement](https://github.com/JackHarb89/KIM/wiki/Vision#vision-statement)
+
 1.2 [Facts](https://github.com/JackHarb89/KIM/wiki/Vision#facts)
+
 1.3 [Three Minutes of Gameplay](https://github.com/JackHarb89/KIM/wiki/Vision#three-minutes-of-gameplay)
+
 1.4 [Unique Selling Points](https://github.com/JackHarb89/KIM/wiki/Vision#unique-selling-points)  
 
 #### 2.Story
@@ -29,9 +32,9 @@
 
 ## 5. PRODUCTION
 5.1 [Team Calendar ](https://calendar.google.com/calendar/embed?src=064hpb395u8d6ibicdmhs96fbg%40group.calendar.google.com&ctz=Europe/Berlin)
+
 5.2[K.I.M. - KANBAN](https://github.com/JackHarb89/KIM/wiki/Story-Assets)
+
 5.3[K.I.M. - Product Backlog ](https://docs.google.com/spreadsheets/d/1A-OCiYs4ibWBDf-V4LJ_ADd07VlgqLwQAz2U0oKSoh0/edit?usp=drive_web)  
-
-
 
 [Inhaltsverzeichnis](https://github.com/JackHarb89/KIM/wiki/Inhaltsverzeichnis#kim---kinetic-intelligent-memory)
