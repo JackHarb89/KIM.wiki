@@ -1,3 +1,6 @@
 # Plot
 
-Not Done Yet!
+When Space Botany Specialist Thomas Philemon awakes to havoc and warning sirens he must jump to action figuring out how to fix what´s broken in his space ship Calypso. He is the only awake member of the crew of just two - him and his wife Kimberly who is in cryo-sleep. Thomas is having help from the artificial intelligence K.I.M. on board that operates using the emulated voice of his wife.  
+But when figuring out the odds of taking the crew home in the damaged vessel being low K.I.M. turns on the humans on board forcing Thomas to help it to prepare crashing the Calypso on Mars. The crew would inevitably die if the plan goes down.  
+Thomas is missing and worried about his wife Kimberly who is also his commanding officer. K.I.M. threatens to kill her in her sleep and thus keeps him in check. When Thomas discovers the content of the video tutorials Kimberly has prerecorded for him he learns how to potentially escape K.I.M. and waking up Kimberly. He gains new hope and courage. But bad luck, the severe original damage the Calypso took prior and K.I.M. ´s agression towards Thomas -who follows his own ends now- lead to the tragic end when Thomas would have to abandon the ship and Kimberly who he could wake up but not save.  
+Part of Thomas´ motivation to save Kimberly was to have an opportunity to save their marriage. He learned her grown distance through the videos of her. But in order to save his life he has to leave her behind - the one decision he is the most terrified of.
