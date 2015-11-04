@@ -1,14 +1,14 @@
 #### 1.Vision
 1.1 [Vision Statement](https://github.com/JackHarb89/KIM/wiki/Vision#vision-statement)<br>
-1.2 [Facts](https://github.com/JackHarb89/KIM/wiki/Vision#facts)
-1.3 [Three Minutes of Gameplay](https://github.com/JackHarb89/KIM/wiki/Vision#three-minutes-of-gameplay)
-1.4 [Unique Selling Points](https://github.com/JackHarb89/KIM/wiki/Vision#unique-selling-points)  
+1.2 [Facts](https://github.com/JackHarb89/KIM/wiki/Vision#facts)<br>
+1.3 [Three Minutes of Gameplay](https://github.com/JackHarb89/KIM/wiki/Vision#three-minutes-of-gameplay)<br>
+1.4 [Unique Selling Points](https://github.com/JackHarb89/KIM/wiki/Vision#unique-selling-points) <br> 
 
 #### 2.Story
-2.1 [Story Outliner](https://github.com/JackHarb89/KIM/wiki/Story#story-outliner)
-2.2 [Plot](https://github.com/JackHarb89/KIM/wiki/Plot#plot)
-2.3 [Character](https://github.com/JackHarb89/KIM/wiki/Character#3-character)  
-2.4 [Story Seg List](https://github.com/JackHarb89/KIM/wiki/Story-Seg-List#story-seg-list)
+2.1 [Story Outliner](https://github.com/JackHarb89/KIM/wiki/Story#story-outliner)<br>
+2.2 [Plot](https://github.com/JackHarb89/KIM/wiki/Plot#plot)<br>
+2.3 [Character](https://github.com/JackHarb89/KIM/wiki/Character#3-character) <br> 
+2.4 [Story Seg List](https://github.com/JackHarb89/KIM/wiki/Story-Seg-List#story-seg-list)<br>
 
 #### 3.Gameplay
 3.1 [Gameloop](https://github.com/JackHarb89/KIM/wiki/Gameloop#gameloop)
