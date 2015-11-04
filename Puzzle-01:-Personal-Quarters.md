@@ -12,9 +12,9 @@ Without power the player can't open the door.
 The door opens when the player finds a way to restore power to the door.  
 
 Puzzle 1.1:
-Der Spieler öffnet die Steuerungskonsole der Tür mit einem Objekte, die mit Kabel (Innenraum Steuerungskonsole) versehen ist, mit einem Gegenstand (Zange, Nagelpfeile etc.) im Raum.  
+The player needs to locate an Object in the room in order to prie open the console by the door and gain access to the electronics and restore power.    
 
-**Benötigte Assets:**#2 - Door Control    
+**Assets needed:**#2 - Door Control    
 Das Verdeck der Konsole muss geöffnet werden um die battarien  zu instaliren um die tur mit strom zu versorgen.   
 **Benötigte Assets:**#4 - Object      
 Ein bewegliches Objekt wie ein Messer, Rasierklinge oder Kreditkarte um das Verdeck zu öffnen.  
