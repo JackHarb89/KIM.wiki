@@ -28,10 +28,8 @@
    4.2.4 [Ship Structure](https://github.com/JackHarb89/KIM/wiki/Ship-Structures#ship-structures)  
 
 ## 5. PRODUCTION
-5.1 [Team Calendar ](https://calendar.google.com/calendar/embed?src=064hpb395u8d6ibicdmhs96fbg%40group.calendar.google.com&ctz=Europe/Berlin)
-
-5.2[K.I.M. - KANBAN](https://github.com/JackHarb89/KIM/wiki/Story-Assets)
-
-5.3[K.I.M. - Product Backlog ](https://docs.google.com/spreadsheets/d/1A-OCiYs4ibWBDf-V4LJ_ADd07VlgqLwQAz2U0oKSoh0/edit?usp=drive_web)  
+5.1 [Team Calendar ](https://calendar.google.com/calendar/embed?src=064hpb395u8d6ibicdmhs96fbg%40group.calendar.google.com&ctz=Europe/Berlin)<br>
+5.2[K.I.M. - KANBAN](https://github.com/JackHarb89/KIM/wiki/Story-Assets)<br>
+5.3[K.I.M. - Product Backlog ](https://docs.google.com/spreadsheets/d/1A-OCiYs4ibWBDf-V4LJ_ADd07VlgqLwQAz2U0oKSoh0/edit?usp=drive_web)  <br>
 
 [Inhaltsverzeichnis](https://github.com/JackHarb89/KIM/wiki/Inhaltsverzeichnis#kim---kinetic-intelligent-memory)
