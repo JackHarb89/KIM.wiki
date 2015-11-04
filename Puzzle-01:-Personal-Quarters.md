@@ -8,17 +8,17 @@ The Player awakens from Hibernation, K.I.M has activated the warning sirens and 
 Puzzle 1.0:
 Without power the player can't open the door.  
 
-**Assets needed:** #1 - Door  
+**Assets needed:** #1 - Door:
 The door opens when the player finds a way to restore power to the door.  
 
 Puzzle 1.1:
 The player needs to locate an Object in the room in order to pry open the console by the door and gain access to the electronics and restore power.    
 
-**Assets needed:** #2 - Door Control  
+**Assets needed:** #2 - Door Control:  
 The cover of the console needs to be removed with the Object to gain access.
 Note inside looks a bit like a motherboard no cables. 
    
-**Assets needed:** #3 - Object      
+**Assets needed:** #3 - Object:      
 The Player needs to locate an sharp object like a razor, knife, screwdriver or crowbar to open the console. 
 
 **Assets needed:**  #7 - Storage-Locker:  
