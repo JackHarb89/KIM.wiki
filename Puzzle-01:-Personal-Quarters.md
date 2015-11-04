@@ -28,6 +28,8 @@ The player now needs to find a way to power the console. In the Storage-Locker t
 Batteries that are gained from investigating the Walk-Man/ Ghettoblaster     
 
 **Assets needed:**  #5 - Walk-Man/ Ghettoblaster:  
-A 3D object that the player will need to rotate to locate the batteries need to solve the puzzle.  
+A 3D object that the player will need to rotate to locate the batteries need to solve the puzzle.
+
+
 
   
