@@ -35,7 +35,11 @@ When the player has acquired the batteries the player will be able to insert the
 
 Puzzle step by step guide 
 
-The player awakens and the moves about the room and discovers that the door is locked 
+The player awakens and the moves about the room and discovers that the door is locked:
+
+Objective: 1 Locate sharp object to pry open the locker
+
+Objective: 2 Investigate the  
 
 
 
