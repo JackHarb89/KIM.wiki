@@ -5,41 +5,34 @@ The Player awakens from Hibernation, K.I.M has activated the warning sirens and 
 
 **Objective: Find a way to escape your quarters!** 
 
-Puzzle 1.0:
-Without power the player can't open the door.  
+### Puzzle 1.0:
+### Without power the player can't open the door.  
 
 **Assets needed:** #1 - Door:  
 The door opens when the player finds a way to restore power to the door.  
 
-Puzzle 1.1:
-The player needs to locate an Object in the room in order to pry open the console by the door and gain access to the electronics and restore power.    
+### Puzzle 1.1:
+### The player needs to locate an Object in the room in order to pry open the console by the door and gain access to the electronics and restore power.    
 
 **Assets needed:** #2 - Door Control:  
 The cover of the console needs to be removed with the Object to gain access.
 Note inside looks a bit like a motherboard no cables. 
    
-**Assets needed:** #3 - Object:      
+**Assets needed:** #3 - Nail-File:      
 The Player needs to locate an sharp object like a razor, knife, screwdriver or crowbar to open the console. 
 
 **Assets needed:**  #7 - Storage-Locker:  
-The player now needs to find a way to power the console. In the Storage-Locker there will be a Walk-Man/ Ghettoblaster which will contain the batteries need to restore power. 
+The player now needs to find a way to power the console. In the locked Storage-Locker there will be a Ghettoblaster which will contain the batteries need to restore power. The player get the locker open with the nail-fail.
 
 **Assets needed:** #4 - Battery:  
-Batteries that are gained from investigating the Walk-Man/ Ghettoblaster     
+Batteries that are gained from investigating the Ghettoblaster     
 
-**Assets needed:**  #5 - Walk-Man/ Ghettoblaster:  
+**Assets needed:**  #5 - Ghettoblaster:  
 A 3D object that the player will need to rotate to locate the batteries need to solve the puzzle.
 
-When the player has acquired the batteries the player will be able to insert them into the door control and thus restore power to the door.
+### When the player has acquired the batteries the player will be able to insert them into the door control and thus restore power to the door.
 
 
-Puzzle step by step guide 
-
-The player awakens and the moves about the room and discovers that the door is locked:
-
-Objective: 1 Locate sharp object to pry open the locker
-
-Objective: 2 Investigate the  
 
 
 
