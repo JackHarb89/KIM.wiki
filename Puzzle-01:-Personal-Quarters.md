@@ -33,7 +33,7 @@ A 3D object that the player will need to rotate to locate the batteries need to 
 ### When the player has acquired the batteries the player will be able to insert them into the door control and thus restore power to the door.
 
 
-
+**Puzzle Step by Step** 
 
 
 
