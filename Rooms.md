@@ -9,7 +9,3 @@ An einem größerem Schaltpult muss der Spieler sich in die Energieversorgung ha
 
 Nach diesem Rätsel soll der Kern Strom haben, muss aber manuell durch ein Knopf am Energiestrang gegenüber der Konsole betätigt werden. Diese kann (wenn das nicht zu viel ist) mit einer Glasscheibe bedeckt sein, die man mit oder ohne einem Gegenstand kaputt macht  
 
-###### Botanischer Garten
-Nachdem der Strom angegangen ist und die Warnung auftrat, das der Botanische Garten nicht mehr aktiv ist, sprich wenn nichts getan wird sterben die Pflanzen ab. 
-In diesem Rätsel wird es darum gehen, verschiedene Komponenten in einer bestimmten Zeit zusammenzufügen, bevor der Spieler dieses Rätsel von vorne beginnen muss:
-Spieler betätigt ein Ventil für den Wasser und Luftdruck, merkt durch ein Zischen (+ visueller Rauch/Dampf) das ein Schlauch getrennt wurde und muss innerhalb von kurzer Zeit zum Schlauch und diese befestigen. Da das aber noch nicht genug ist soll (ich betone und wiederhole “soll”) der Spieler den Strang verfolgen um weitere Ventile zu Öffnungen und Ausweichlöcher zu schließen bis Wasserspritzer in der Deckenanlage auftauchen. Solange dieser Zustand nicht erfüllt ist muss der Spieler jeden Schritt wiederholen. Bis er den besten Laufweg kennt und im Petto hat und wir erzielen etwas Spielzeit
