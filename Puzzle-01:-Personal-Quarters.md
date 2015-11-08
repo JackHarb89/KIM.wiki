@@ -30,7 +30,7 @@ Batteries that are gained from investigating the Ghettoblaster
 **Assets needed:**  #5 - Ghettoblaster:  
 A 3D object that the player will need to rotate to locate the batteries need to solve the puzzle.
 
-### When the player has acquired the batteries the player will be able to insert them into the door control and thus restore power to the door.
+### When the player has acquired the batteries the player will be able to insert them into the door control and thus restore power to the door.  
 
 
 **Puzzle Step by Step** 
