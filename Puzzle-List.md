@@ -1,4 +1,4 @@
-# **Puzzlelist**
+# **Puzzle List**
 
 1. [Puzzle 01: Personal Quarters](https://github.com/JackHarb89/KIM/wiki/Puzzle-01:-Personal-Quarters#puzzle-01-personal-quarters)  
 1. [Puzzle](https://github.com/JackHarb89/KIM/wiki/2.-Puzzle#2-puzzle)  
