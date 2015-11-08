@@ -18,7 +18,7 @@
 1. [Controlls](https://github.com/JackHarb89/KIM/wiki/Controlls#controlls)  
 1. Level  
   3.1 [Room List](https://github.com/JackHarb89/KIM/wiki/Room-List#room-list)  
-  3.2 [Puzzle List](https://github.com/JackHarb89/KIM/wiki/Puzzlelist#puzzlelist)  
+  3.2 [Puzzle List](https://github.com/JackHarb89/KIM/wiki/Puzzle-List#puzzle-list)  
   3.3 [Level Skizzen](https://github.com/JackHarb89/KIM/wiki/Level-Skizzen#level-skizzen) 
 
 
