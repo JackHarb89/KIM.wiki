@@ -1,4 +1,4 @@
-# **Roomlist**
+# **Room List**
 1. **Bridge**
 1. **[Personal Quarters](https://github.com/JackHarb89/KIM/wiki/Rooms#living-room)**    
 2. **[Engineering](https://github.com/JackHarb89/KIM/wiki/Rooms#energie-raum)**  
