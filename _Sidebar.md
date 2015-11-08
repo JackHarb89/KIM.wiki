@@ -16,8 +16,8 @@
 3.3 [Controlls](https://github.com/JackHarb89/KIM/wiki/Controlls#controlls)  
 3.4 Level  
   3.4.2 [Schiffsübersicht](https://github.com/JackHarb89/KIM/wiki/Raumschiff:-%C3%9Cbersicht)  
-  3.4.2 [Roomlist](https://github.com/JackHarb89/KIM/wiki/Roomlist#roomlist)  
-  3.4.3 [Puzzlelist](https://github.com/JackHarb89/KIM/wiki/Puzzlelist#puzzlelist)  
+  3.4.2 [Room List](https://github.com/JackHarb89/KIM/wiki/Room-List#room-list)  
+  3.4.3 [Puzzle List](https://github.com/JackHarb89/KIM/wiki/Puzzlelist#puzzlelist)  
   3.4.4 [Level Skizzen](https://github.com/JackHarb89/KIM/wiki/Level-Skizzen#level-skizzen) 
 
 ## 4. Art
