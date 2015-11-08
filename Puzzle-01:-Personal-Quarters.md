@@ -35,6 +35,17 @@ A 3D object that the player will need to rotate to locate the batteries need to 
   
 **Puzzle Step by Step** 
 
+Step: 01  
+  
+The player needs to search the Quarters for #3 - Nail-File  
+  
+Step: 02  
+  
+The the player is able to open the #2 - Door Control:  
+  
+Step: 03 
+
+No power the player needs to use #3 - Nail-File to open  #7 - Storage-Locker 1 and (
 
 
   
