@@ -4,4 +4,4 @@
 2. **[Engineering](https://github.com/JackHarb89/KIM/wiki/Engineering#engineering)**  
 1. **[Storage / Cargo](https://github.com/JackHarb89/KIM/wiki/Storage---Cargo)**   
 3. **[Botanic Lab](https://github.com/JackHarb89/KIM/wiki/Botanic-Lab#botanic-lab)**
-4. **Docking port / Escape capsule**
+4. **[Docking port / Escape capsule](https://github.com/JackHarb89/KIM/wiki/Docking-port---Escape-capsule)**
