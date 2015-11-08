@@ -41,11 +41,18 @@ The player needs to search the Quarters for #3 - Nail-File
   
 Step: 02  
   
-The the player is able to open the #2 - Door Control:  
+The the player is able to open the #2 - Door Control using the #3 - Nail-File 
   
 Step: 03 
 
-No power the player needs to use #3 - Nail-File to open  #7 - Storage-Locker 1 and (
+No power the player needs to use #3 - Nail-File to open  #7 - Storage-Locker 1 and (2 Kimberly"s locker) to find #5 - Ghettoblaster which has #4 - Battery that can be use on the #2 - Door Control to open it.  
+  
+Step: 04  
+  
+The player needs to investigate the #5 - Ghettoblaster to find the #4 - Battery  
 
+Step: 05  
+  
+The player can now use the #4 - Battery on the #2 - Door Control to restore power and open it to escape the room. 
 
   
