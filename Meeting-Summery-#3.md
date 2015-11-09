@@ -76,4 +76,5 @@ Das Wiki kann je nach Erhabenheit der Verfassers auf Deutsch oder auf Englisch g
 <TD>Art</TD>
 <TD>Assets Gameplay, Story, Probs</TD>
 </TR>
+</TABLE>
 
