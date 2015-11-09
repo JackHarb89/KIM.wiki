@@ -18,8 +18,8 @@ The door opens when the player finds a way to restore power to the door.
 The cover of the console needs to be removed with the Object to gain access.
 Note inside looks a bit like a motherboard no cables. 
    
-**Assets needed:** #3 - Nail-File:      
-The Player needs to locate an sharp object like a razor, knife, screwdriver or crowbar to open the console. 
+**Assets needed:** #3 - Screwdriver:      
+The Player needs to locate an sharp object in this case a screwdriver to open the console. 
 
 **Assets needed:**  #7 - Storage-Locker:  
 The player now needs to find a way to power the console. In the locked Storage-Locker there will be a Ghettoblaster which will contain the batteries need to restore power. The player get the locker open with the nail-fail.
@@ -40,15 +40,15 @@ A 3D object that the player will need to rotate to locate the batteries need to 
 
 Step: 01  
   
-The player needs to search the Quarters for #3 - Nail-File  
+The player needs to search the Quarters for #3 - Screwdriver  
   
 Step: 02  
   
-The the player is able to open the #2 - Door Control using the #3 - Nail-File 
+The the player is able to open the #2 - Door Control using the #3 - Screwdriver 
   
 Step: 03 
 
-No power the player needs to use #3 - Nail-File to open  #7 - Storage-Locker 1 and (2 Kimberly"s locker) to find #5 - Ghettoblaster which has #4 - Battery that can be use on the #2 - Door Control to open it.  
+No power the player needs to use #3 - Screwdriver to open  #7 - Storage-Locker 1 and (2 Kimberly"s locker) to find #5 - Ghettoblaster which has #4 - Battery that can be use on the #2 - Door Control to open it.  
   
 Step: 04  
   
