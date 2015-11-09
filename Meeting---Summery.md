@@ -1,6 +1,6 @@
 # Meeting - Summery
 
-1. [Meeting Summery: #1 (17.10.2015)](https://github.com/JackHarb89/KIM/wiki/Meeting-Summery-%231)
+1. [Meeting Summery: #1 - War kick of meeting (17.10.2015)](https://github.com/JackHarb89/KIM/wiki/Meeting-Summery-%231)
 2. Meeting Summery: #2 (27.10.2015)
     * [Meeting #2 Referencscreens](https://drive.google.com/drive/folders/0B4wiLsEIkD8ueFlFOUp4cGtpLTQ)
 3. Meeting Summery: #3 (05.11.2015)
