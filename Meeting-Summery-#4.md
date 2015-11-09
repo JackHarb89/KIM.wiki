@@ -134,7 +134,7 @@ Das zweite Objekt zum Einsammeln (Bsp.: Batterie) werden ohne Interaktion rausge
 
 ### Wo soll der Pivet von rotierenden Objekten angelegt sein?
 
-Bei allen Objekten, mit die der Spieler aufheben kann liegt der Pivel in der Mitte des Objekts.
+Bei allen Objekten, mit die der Spieler aufheben oder rotieren kann liegt der Pivel in der Mitte des Objekts.
 
 ### Sollen Assets, die man aufheben kann, in der Kanban-Liste gekennzeichnet werden?
 
