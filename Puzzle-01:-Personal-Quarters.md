@@ -1,4 +1,4 @@
-#**Puzzle 01: Personal Quarters**
+#**Puzzle 01: [Personal Quarters](https://github.com/JackHarb89/KIM/wiki/Personal-Quarters)**
 
 **StorySEG_01:**  
    
