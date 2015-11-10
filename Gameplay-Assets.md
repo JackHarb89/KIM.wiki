@@ -12,7 +12,7 @@
 </TR>
 <TR>
 <TH>#5</TH>
-<TD><a href="https://github.com/JackHarb89/KIM/wiki/%234---Screwdriver">Ghettoblaster</a></TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%235-Ghettoblaster">Ghettoblaster</a></TD>
 </TR>
 <TR>
 <TH>#8</TH>
