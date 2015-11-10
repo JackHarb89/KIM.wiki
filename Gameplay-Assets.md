@@ -4,11 +4,11 @@
 <Table Border=0>
 <TR>
 <TH>#2</TH>
-<TD> <a href="https://github.com/JackHarb89/KIM/wiki/%232---Doorcontrol-Panel">Doorcontrol-Panel</a></TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%232---Doorcontrol-Panel">Doorcontrol-Panel</a></TD>
 </TR>
 <TR>
 <TH>#4</TH>
-<TD>Screwdriver</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%234---Screwdriver">Screwdriver</a></TD>
 </TR>
 <TR>
 <TH>#5</TH>
