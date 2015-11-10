@@ -10,7 +10,7 @@
 </TR>
 <TR>
 <TH>#33</TH>
-<TD>Icon Push object hand</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2333-Icon-Push-object-hand">Icon Push object hand</a></TD>
 </TR>
 <TR>
 <TH>#34</TH>
