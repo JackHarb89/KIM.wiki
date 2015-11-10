@@ -8,7 +8,7 @@ The corporate owned Spaceship is designed for a crew of 2. It has 6 sections whi
 5. **[Botanic Lab](https://github.com/JackHarb89/KIM/wiki/Botanic-Lab#botanic-lab)**  
 6. **[Docking port / Escape capsule](https://github.com/JackHarb89/KIM/wiki/Docking-port---Escape-capsule)**  
   
-The dimensions are 14 meters by 30 meters     
+The dimensions are 14 meters by 30 meters and its mission is to transport variety of seeds to Mars for further colonization expansions. It is based on the space shuttle only has one vertical deck  
                  
 
 ###### Spaceship Room layout 
