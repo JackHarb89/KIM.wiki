@@ -1,7 +1,7 @@
 ###### Personal Quarters
 
 This is the crew cabin of the ship it contains a assortment of things that can be found in an normal apartment. 
-Such as the following: A submarine style bunk bed with build in cabinet compartments for efficient storage. It also contains a cryo-chamber in the corner of the room.      
+Such as the following: A submarine style bunk bed with build in cabinet compartments for efficient storage. It also contains a cryo-chamber in the corner of the room for deep sleep on long term trips. It also contains a fully equipped submarine style kitchen with veriest cooking utensils.          
 
 ###### Skizze Isometrische Ansicht
 ![](http://i.imgur.com/OXmpOp5.png)
