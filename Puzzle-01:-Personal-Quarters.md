@@ -11,7 +11,8 @@ The outside hull of the Calypso has been breached; Thomas wakes up to warning si
 ### Without power the player can't open the door.  
 
 <Table Border=0.2><TR><TH>Assets #</TH><TH>Assets needed</TH><TH>Description</TH></TR><TR><TH>#39</TH> <TH><a href="https://github.com/JackHarb89/KIM/wiki/%2339-Door-Normal">Door</a></TH><TD>The door opens when the player finds a way to restore power to the door.</TD></TR><TR><TH>#2</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%232---Doorcontrol-Panel">Door Control</a></TH><TD>The cover of the console needs to be removed with the Object to gain access.</TD></TR><TR><TH>#4</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%234---Screwdriver">Screwdriver</a></TH><TD>The Player needs to locate an sharp object in this case a screwdriver to open the console.</TD></TR><TR><TH>#51</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%2351-Wall-Lockers">Storage-Locker</a></TH><TD>The player now needs to find a way to power the console. In the locked Storage-Locker there will be a Ghettoblaster which will contain the batteries need to restore power. The player get the locker open with the nail-fail.</TD></TR><TR><TH>#8</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%238-Battery">Battery</a></TH><TD>Batteries that are gained from investigating the Ghettoblaster</TD></TR><TR><TH>#5</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%235-Ghettoblaster">Ghettoblaster</a></TH><TD>A 3D object that the player will need to rotate to locate the batteries need to solve the puzzle.</TD></TR></TABLE>
-
+###### Asset-Skizze
+![](http://i.imgur.com/RCF5Tgm.png)
 
 ### Puzzle 1.1:
 The player needs to locate an Object in the room in order to pry open the console by the door and gain access to the electronics and restore power.  
