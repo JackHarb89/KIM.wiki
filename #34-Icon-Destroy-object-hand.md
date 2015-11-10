@@ -1,0 +1,1 @@
+# #34 Icon Destroy object hand
