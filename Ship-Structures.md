@@ -1,4 +1,4 @@
-# Ship Structures
+# 4.2.4 Ship Structures
 <Table Border=0>
 <TR>
 <TH>#6</TH>
