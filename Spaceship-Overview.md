@@ -1,6 +1,6 @@
 #Level Skizzen  
   
-## Raumschiff Allgemein
+## Spaceship Overview
 
 The Spaceship is designed for a crew of 2. It has 6 sections which are as follows:  
 1. **[Bridge](https://github.com/JackHarb89/KIM/wiki/Bridge)**  
