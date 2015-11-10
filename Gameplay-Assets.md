@@ -4,7 +4,7 @@
 <Table Border=0>
 <TR>
 <TH>#2</TH>
-<TD>Doorcontrol-Panel</TD>
+<TD> <a href="https://github.com/JackHarb89/KIM/wiki/%232---Doorcontrol-Panel">Doorcontrol-Panel</a></TD>
 </TR>
 <TR>
 <TH>#4</TH>
