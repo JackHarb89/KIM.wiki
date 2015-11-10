@@ -1,6 +1,4 @@
-#Level Skizzen  
-  
-## Spaceship Overview
+# Spaceship Overview
 
 ###### Spaceship Outside Concept  
 ![](http://i.imgur.com/sQuS74z.jpg)  
