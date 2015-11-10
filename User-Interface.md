@@ -2,7 +2,7 @@
 <Table Border=0>
 <TR>
 <TH>#31</TH>
-<TD>Icon Pick up onject hand</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2331-Icon-Pick-up-object-hand">Icon Pick up object hand</a></TD>
 </TR>
 <TR>
 <TH>#32</TH>
