@@ -4,7 +4,7 @@
 <Table Border=0>
 <TR>
 <TH>#13</TH>
-<TD>Poster</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2313-Poster">Poster</a></TD>
 </TR>
 <TR>
 <TH>#17</TH>
