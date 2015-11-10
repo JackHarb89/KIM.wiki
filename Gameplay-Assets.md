@@ -1,4 +1,4 @@
-# Gameplay Assets  
+# 4.2.1 Gameplay Assets  
 
 ## [Puzzle 1: Personal Quarters](https://github.com/JackHarb89/KIM/wiki/Puzzle-01:-Personal-Quarters#puzzle-01-personal-quarters)
 <Table Border=0>
