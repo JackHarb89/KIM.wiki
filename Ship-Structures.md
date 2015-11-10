@@ -34,7 +34,7 @@
 </TR>
 <TR>
 <TH>#48</TH>
-<TD>Wall Kitchen</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2348-Wall-Kitchen">Wall Kitchen</a></TD>
 </TR>
 <TR>
 <TH>#49</TH>
