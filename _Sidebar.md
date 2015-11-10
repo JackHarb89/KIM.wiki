@@ -15,7 +15,7 @@
 3.2 [Interface Images](https://github.com/JackHarb89/KIM/wiki/Interface-Images#interace-images)      
 3.3 [Controlls](https://github.com/JackHarb89/KIM/wiki/Controlls#controlls)  
 3.4 Level  
-  3.4.2 [Schiffsübersicht](https://github.com/JackHarb89/KIM/wiki/Raumschiff:-%C3%9Cbersicht)  
+  3.4.2 [Spaceship Overview](https://github.com/JackHarb89/KIM/wiki/Spaceship-Overview)  
   3.4.2 [Room List](https://github.com/JackHarb89/KIM/wiki/Room-List#room-list)  
   3.4.3 [Puzzle List](https://github.com/JackHarb89/KIM/wiki/Puzzle-List#puzzle-list)  
   3.4.4 [Level Skizzen](https://github.com/JackHarb89/KIM/wiki/Level-Skizzen#level-skizzen) 
