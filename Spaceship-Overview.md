@@ -2,6 +2,9 @@
   
 ## Spaceship Overview
 
+###### Spaceship Outside Concept  
+![](http://i.imgur.com/sQuS74z.jpg)  
+
 The corporate owned Spaceship is designed for a crew of 2. It has 6 sections which are as follows:  
 1. **[Bridge](https://github.com/JackHarb89/KIM/wiki/Bridge)**  
 2. **[Personal Quarters](https://github.com/JackHarb89/KIM/wiki/Personal-Quarters)**    
@@ -16,9 +19,7 @@ The dimensions are 14 meters by 30 meters
 ###### Spaceship Room layout 
 ![](http://i.imgur.com/wQKc2gO.jpg)
   
-###### Spaceship Outside Concept  
-![](http://i.imgur.com/sQuS74z.jpg)  
-  
+ 
   
 ###### Spaceship Old
 ![](http://i.imgur.com/5f0Mrxv.jpg)
