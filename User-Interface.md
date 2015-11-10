@@ -14,7 +14,7 @@
 </TR>
 <TR>
 <TH>#34</TH>
-<TD>Icon Destroy object hand</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2334-Icon-Destroy-object-hand">Icon Destroy object hand</a></TD>
 </TR>
 <TR>
 <TH>#35</TH>
