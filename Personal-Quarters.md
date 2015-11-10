@@ -1,6 +1,7 @@
 ###### Personal Quarters
 
-This is the crew cabin of the ship and also the place where the player awakens at the beginning of the game 
+This is the crew cabin of the ship it contains a assortment of things that can be found in an normal apartment. 
+Such as the following: A submarine style bunk bed  
 
 ###### Skizze Isometrische Ansicht
 ![](http://i.imgur.com/OXmpOp5.png)
