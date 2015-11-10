@@ -20,6 +20,6 @@
 </TR>
 <TR>
 <TH>#47</TH>
-<TD>Screw</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2347-Screw">Screw</a></TD>
 </TR>
 </TABLE>
