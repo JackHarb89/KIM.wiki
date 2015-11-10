@@ -1,4 +1,4 @@
-# Story Assets
+# 4.2.2 Story Assets
 
 ## [Personal Qaurters](https://github.com/JackHarb89/KIM/wiki/Personal-Quarters)
 <Table Border=0>
