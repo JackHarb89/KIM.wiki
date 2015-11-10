@@ -1,1 +1,51 @@
 # Ship Structures
+<Table Border=0>
+<TR>
+<TH>#6</TH>
+<TD>Wall Desk</TD>
+</TR>
+<TR>
+<TH>#14</TH>
+<TD>Wall Bed</TD>
+</TR>
+<TR>
+<TH>#37</TH>
+<TD>Wall Straight Normal</TD>
+</TR>
+<TR>
+<TH>#38</TH>
+<TD>Wall Corner Outside Normal</TD>
+</TR>
+<TR>
+<TH>#39</TH>
+<TD>Door Normal</TD>
+</TR>
+<TR>
+<TH>#40</TH>
+<TD>Wall Corner Inside Normal</TD>
+</TR>
+<TR>
+<TH>#41</TH>
+<TD>Door Frame Normal</TD>
+</TR>
+<TR>
+<TH>#42</TH>
+<TD>Wall Window Normal</TD>
+</TR>
+<TR>
+<TH>#48</TH>
+<TD>Wall Kitchen</TD>
+</TR>
+<TR>
+<TH>#49</TH>
+<TD>Door Frame with Console</TD>
+</TR>
+<TR>
+<TH>#50</TH>
+<TD>Wall Window</TD>
+</TR>
+<TR>
+<TH>#51</TH>
+<TD>Wall Lockers</TD>
+</TR>
+</TABLE>
