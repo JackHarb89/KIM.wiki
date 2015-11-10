@@ -8,7 +8,7 @@
 </TR>
 <TR>
 <TH>#17</TH>
-<TD>Teddy-Bear</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2317-Teddy-Bear">Teddy-Bear</a></TD>
 </TR>
 <TR>
 <TH>#28</TH>
