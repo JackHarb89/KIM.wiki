@@ -1,0 +1,1 @@
+# #32 Icon Turn object hand
