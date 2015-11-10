@@ -6,7 +6,7 @@
 </TR>
 <TR>
 <TH>#32</TH>
-<TD>Icon Turn object hand</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2332-Icon-Turn-object-hand">Icon Turn object hand</a></TD>
 </TR>
 <TR>
 <TH>#33</TH>
