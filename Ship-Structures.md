@@ -46,6 +46,6 @@
 </TR>
 <TR>
 <TH>#51</TH>
-<TD><a href0"https://github.com/JackHarb89/KIM/wiki/%2351-Wall-Lockers">Wall Lockers</a></TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2351-Wall-Lockers">Wall Lockers</a></TD>
 </TR>
 </TABLE>
