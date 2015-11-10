@@ -18,7 +18,7 @@
 </TR>
 <TR>
 <TH>#35</TH>
-<TD>Icon open object hand</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2335-Icon-open-object-hand">Icon Open object hand</a></TD>
 </TR>
 <TR>
 <TH>#36</TH>
