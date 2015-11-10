@@ -26,7 +26,7 @@
 </TR>
 <TR>
 <TH>#41</TH>
-<TD>Door Frame Normal</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2341-Door-Frame-Normal">Door Frame Normal</a></TD>
 </TR>
 <TR>
 <TH>#42</TH>
