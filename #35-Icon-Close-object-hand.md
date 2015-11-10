@@ -1,0 +1,1 @@
+# #35 Icon Close object hand
