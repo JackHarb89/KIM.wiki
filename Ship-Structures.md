@@ -14,7 +14,7 @@
 </TR>
 <TR>
 <TH>#38</TH>
-<TD>Wall Corner Outside Normal</TD>
+<TD><a href=2https://github.com/JackHarb89/KIM/wiki/%2338-Wall-Corner-Outside-Normal">Wall Corner Outside Normal</a></TD>
 </TR>
 <TR>
 <TH>#39</TH>
