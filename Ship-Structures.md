@@ -30,7 +30,7 @@
 </TR>
 <TR>
 <TH>#42</TH>
-<TD>Wall Window Normal</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2342-Wall-Window-Normal">Wall Window Normal</a></TD>
 </TR>
 <TR>
 <TH>#48</TH>
