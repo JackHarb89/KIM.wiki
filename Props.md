@@ -1,4 +1,4 @@
-# Props
+# 4.2.3 Props
 ## [Personal Quarters](https://github.com/JackHarb89/KIM/wiki/Personal-Quarters)
 <Table Border=0>
 <TR>
