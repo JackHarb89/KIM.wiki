@@ -43,6 +43,12 @@ The player can now use the #4 - Battery on the #2 - Door Control to restore powe
 
   
   
+  
+| Day     | Meal    | [Price](https://trello.com/b/39A94kbt/k-i-m-sprint-2-09-11-15-22-11-15) |
+| --------|---------|-------|
+| Monday  | pasta   | $6    |
+| Tuesday | chicken | $8    |
+  
 
 
   
