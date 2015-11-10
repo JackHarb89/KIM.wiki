@@ -7,7 +7,7 @@
 </TR>
 <TR>
 <TH>#45</TH>
-<TD>Laundry Pile</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2345-Laundry-Pile">Laundry-Pile</a></TD>
 </TR>
 <TR>
 <TH>#46</TH>
