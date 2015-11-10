@@ -22,7 +22,7 @@
 </TR>
 <TR>
 <TH>#40</TH>
-<TD>Wall Corner Inside Normal</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2340-Wall-Corner-Inside-Normal">Wall Corner Inside Normal</a></TD>
 </TR>
 <TR>
 <TH>#41</TH>
