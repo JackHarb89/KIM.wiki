@@ -42,7 +42,7 @@
 </TR>
 <TR>
 <TH>#50</TH>
-<TD>Wall Window</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2351-Wall-Window">Wall Window</a></TD>
 </TR>
 <TR>
 <TH>#51</TH>
