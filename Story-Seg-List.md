@@ -6,4 +6,4 @@
 1. [StorySeg_04](https://github.com/JackHarb89/KIM/wiki/StorySeg_04#storyseg_04)  
 1. [StorySeg_06](https://github.com/JackHarb89/KIM/wiki/StorySeg_06#storyseg_06)
 1. [StorySeg_07](https://github.com/JackHarb89/KIM/wiki/StorySeg_07#storyseg_07)  
-1. [StorySeg:08](https://github.com/JackHarb89/KIM/wiki/_new#storyseg_08)
+1. [StorySeg:08](https://github.com/JackHarb89/KIM/wiki/StorySeg_08#storyseg_08)
