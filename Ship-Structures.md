@@ -38,7 +38,7 @@
 </TR>
 <TR>
 <TH>#49</TH>
-<TD>Door Frame with Console</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2349-Door-Frame-with-Console">Door Frame with Console</a></TD>
 </TR>
 <TR>
 <TH>#50</TH>
