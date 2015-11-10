@@ -8,6 +8,17 @@ The Player awakens from Hibernation, K.I.M has activated the warning sirens and 
 ### Puzzle 1.0:
 ### Without power the player can't open the door.  
 
+<Table Border=0>
+<TR>
+<TH>Assets needed</TH>
+<TH>Description</TH>
+</TR>
+<TR>
+<TH>#1 - Door</TH>
+<TD>The door opens when the player finds a way to restore power to the door.</TD>
+</TR>
+</TABLE>
+
 **Assets needed:** #1 - Door:  
 The door opens when the player finds a way to restore power to the door.  
 
