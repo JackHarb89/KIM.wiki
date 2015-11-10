@@ -15,7 +15,7 @@
 <TD>Photo</TD>
 </TR>
 <TR>
-<TH>#48</TH>
-<TD>Tablet</TD>
+<TH>#52</TH>
+<TD>Monitor</TD>
 </TR>
 </TABLE>
