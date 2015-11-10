@@ -14,32 +14,29 @@ Note inside looks a bit like a motherboard no cables.</TD></TR><TR><TH>#3</TH><T
 
 
 ### Puzzle 1.1:
-### The player needs to locate an Object in the room in order to pry open the console by the door and gain access to the electronics and restore power.    
-### When the player has acquired the batteries the player will be able to insert them into the door control and thus restore power to the door.  
+The player needs to locate an Object in the room in order to pry open the console by the door and gain access to the electronics and restore power.  
+  
+When the player has acquired the batteries the player will be able to insert them into the door control and thus restore power to the door.  
    
-**Puzzle Step by Step**  
-
-<Table Border=0.2><TR><TH>Steps</TH><TH>Action</TH></TR><TH>Step: 01</TH><TH>The player needs to search the Quarters for #3 - Screwdriver</TH><TR><TH>Step: 02</TH><TH>The the player is able to open the #2 - Door Control using the #3 - Screwdriver</TH></TR><TR><TH>Step: 03</TH><TH>No power the player needs to use #3 - Screwdriver to open  #7 - Storage-Locker 1 and (2 Kimberly"s locker) to find #5 - Ghettoblaster which has #4 - Battery that can be use on the #2 - Door Control to open it.</TH></TR><TR><TH>Step: 04</TH><TH>The player needs to investigate the #5 - Ghettoblaster to find the #4 - Battery</TH></TR><TH>Step: 05</TH><TH>The player can now use the #4 - Battery on the #2 - Door Control to restore power and open it to escape the room.</TH></TR></TABLE>  
-  
-  
-  
-Step: 01  
+## **Puzzle Step by Step**  
+ 
+**Step: 01**  
   
 The player needs to search the Quarters for #3 - Screwdriver  
   
-Step: 02  
+**Step: 02**  
   
 The the player is able to open the #2 - Door Control using the #3 - Screwdriver 
   
-Step: 03 
+**Step: 03** 
 
 No power the player needs to use #3 - Screwdriver to open  #7 - Storage-Locker 1 and (2 Kimberly"s locker) to find #5 - Ghettoblaster which has #4 - Battery that can be use on the #2 - Door Control to open it.  
   
-Step: 04  
+**Step: 04**  
   
 The player needs to investigate the #5 - Ghettoblaster to find the #4 - Battery  
 
-Step: 05  
+**Step: 05**  
   
 The player can now use the #4 - Battery on the #2 - Door Control to restore power and open it to escape the room. 
 
