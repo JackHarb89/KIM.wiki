@@ -10,7 +10,7 @@
 </TR>
 <TR>
 <TH>#37</TH>
-<TD>Wall Straight Normal</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2337-Wall-Straight-Normal">Wall Straight Normal</a></TD>
 </TR>
 <TR>
 <TH>#38</TH>
