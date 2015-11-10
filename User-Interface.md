@@ -22,6 +22,6 @@
 </TR>
 <TR>
 <TH>#36</TH>
-<TD>Icon Close object hand</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2335-Icon-Close-object-hand">Icon Close object hand</a></TD>
 </TR>
 </TABLE>
