@@ -2,7 +2,13 @@
   
 ## Raumschiff Allgemein
 
-The Spaceship is designed for a crew of 2. It has 6 sections which are as follows
+The Spaceship is designed for a crew of 2. It has 6 sections which are as follows:  
+1. **[Bridge](https://github.com/JackHarb89/KIM/wiki/Bridge)**  
+2. **[Personal Quarters](https://github.com/JackHarb89/KIM/wiki/Personal-Quarters)**    
+3. **[Engineering](https://github.com/JackHarb89/KIM/wiki/Engineering#engineering)**  
+4. **[Science Lab](https://github.com/JackHarb89/KIM/wiki/Science-Lab#science-lab)**   
+5. **[Botanic Lab](https://github.com/JackHarb89/KIM/wiki/Botanic-Lab#botanic-lab)**  
+6. **[Docking port / Escape capsule](https://github.com/JackHarb89/KIM/wiki/Docking-port---Escape-capsule)**
 
 
 14 x 30                  
