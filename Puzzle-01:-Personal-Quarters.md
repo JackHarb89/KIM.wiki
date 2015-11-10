@@ -1,7 +1,8 @@
 #**Puzzle 01: Personal Quarters**
 
-**Story:**   
-The Player awakens from Hibernation, K.I.M has activated the warning sirens and is currently announcing warnings over the PA system. The ship has lost power due to technical problems and several malfunctioning systems.  
+**StorySEG_01:**   
+the outside hull of the Calypso has been breached; Thomas wakes up to warning sirens and havoc lights; he needs to get the section door opened and get the electricity on board up and running again ; K.I.M. guides him to the best of its abilities as an AI over voice-com and graphic displays; after succeeding Thomas expresses being happy with the aid of K.I.M. helping with problem solving and missing Kimberly because of the nature and design of their mission
+
 
 **Objective: Find a way to escape your quarters!** 
 
