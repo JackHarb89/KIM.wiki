@@ -6,7 +6,7 @@
 </TR>
 <TR>
 <TH>#14</TH>
-<TD>Wall Bed</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2314-Wall-Bed">Wall Bed</a></TD>
 </TR>
 <TR>
 <TH>#37</TH>
