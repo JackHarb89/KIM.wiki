@@ -7,8 +7,11 @@
 
 **StorySeg_03-**  
 Thomas follows K.I.M.s directions to prepare the ship for the crash landing:  
+
 _harvesting the plant seeds and storing them (FrostyPlant Puzzle)_   
+
 _typing the override codes into the terminal, harvesting the plant seeds and storing them,_
+
 **T**: he expresses his bitterness with the situation basically assisting his own violent death and that of his wife whose voice he is now forced upon by K.I.M. 
  
 **I**: that is uttering warnings and threats 
