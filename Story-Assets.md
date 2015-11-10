@@ -12,7 +12,7 @@
 </TR>
 <TR>
 <TH>#28</TH>
-<TD>Photo</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2328-Photo">Photo</a></TD>
 </TR>
 <TR>
 <TH>#52</TH>
