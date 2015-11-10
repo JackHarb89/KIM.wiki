@@ -15,7 +15,7 @@
 3.2 [Interface Images](https://github.com/JackHarb89/KIM/wiki/Interface-Images#interace-images)      
 3.3 [Controlls](https://github.com/JackHarb89/KIM/wiki/Controlls#controlls)  
 3.4 Level  
-  3.4.1 [Spaceship Overview](https://github.com/JackHarb89/KIM/wiki/Calypso-Spaceship-Overview)  
+  3.4.1 [Calypso Spaceship Overview](https://github.com/JackHarb89/KIM/wiki/Calypso-Spaceship-Overview)  
   3.4.2 [Puzzle List](https://github.com/JackHarb89/KIM/wiki/Puzzle-List#puzzle-list)  
   3.4.3 [Level Skizzen](https://github.com/JackHarb89/KIM/wiki/Level-Skizzen#level-skizzen) 
 
