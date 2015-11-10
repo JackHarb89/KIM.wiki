@@ -3,7 +3,7 @@
 <Table Border=0>
 <TR>
 <TH>#44</TH>
-<TD>Diary</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2344-Diary">Diary</a></TD>
 </TR>
 <TR>
 <TH>#45</TH>
