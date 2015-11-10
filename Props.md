@@ -11,6 +11,6 @@
 </TR>
 <TR>
 <TH>#46</TH>
-<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2346-Bag>Bag</a></TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2346-Bag">Bag</a></TD>
 </TR>
 </TABLE>
