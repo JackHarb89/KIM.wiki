@@ -18,7 +18,7 @@
 </TR>
 <TR>
 <TH>#39</TH>
-<TD>Door Normal</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2339-Door-Normal">Door Normal</a></TD>
 </TR>
 <TR>
 <TH>#40</TH>
