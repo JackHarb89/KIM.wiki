@@ -2,7 +2,7 @@
 <Table Border=0>
 <TR>
 <TH>#6</TH>
-<TD>Wall Desk</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%236-Wall-Desk">Wall Desk</a></TD>
 </TR>
 <TR>
 <TH>#14</TH>
