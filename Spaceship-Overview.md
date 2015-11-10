@@ -2,7 +2,7 @@
   
 ## Spaceship Overview
 
-The Spaceship is designed for a crew of 2. It has 6 sections which are as follows:  
+The corporate owned Spaceship is designed for a crew of 2. It has 6 sections which are as follows:  
 1. **[Bridge](https://github.com/JackHarb89/KIM/wiki/Bridge)**  
 2. **[Personal Quarters](https://github.com/JackHarb89/KIM/wiki/Personal-Quarters)**    
 3. **[Engineering](https://github.com/JackHarb89/KIM/wiki/Engineering#engineering)**  
@@ -10,7 +10,7 @@ The Spaceship is designed for a crew of 2. It has 6 sections which are as follow
 5. **[Botanic Lab](https://github.com/JackHarb89/KIM/wiki/Botanic-Lab#botanic-lab)**  
 6. **[Docking port / Escape capsule](https://github.com/JackHarb89/KIM/wiki/Docking-port---Escape-capsule)**  
   
-The spaceships dimensions are 14 meters by 30 meters  
+The dimensions are 14 meters by 30 meters     
                   
 
 ###### Spaceship Room layout 
