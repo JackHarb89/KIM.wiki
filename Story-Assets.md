@@ -16,6 +16,6 @@
 </TR>
 <TR>
 <TH>#52</TH>
-<TD>Monitor</TD>
+<TD><a href="https://github.com/JackHarb89/KIM/wiki/%2352-Monitor">Monitor</a></TD>
 </TR>
 </TABLE>
