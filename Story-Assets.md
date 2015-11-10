@@ -1,7 +1,21 @@
 # Story Assets
 
-**1. Asset:**  
-Beschreibung  
-
-**2. Asset:**  
-Beschreibung
+## [Personal Qaurters](https://github.com/JackHarb89/KIM/wiki/Personal-Quarters)
+<Table Border=0>
+<TR>
+<TH>#13</TH>
+<TD>Poster</TD>
+</TR>
+<TR>
+<TH>#17</TH>
+<TD>Teddy-Bear</TD>
+</TR>
+<TR>
+<TH>#28</TH>
+<TD>Photo</TD>
+</TR>
+<TR>
+<TH>#48</TH>
+<TD>Tablet</TD>
+</TR>
+</TABLE>
