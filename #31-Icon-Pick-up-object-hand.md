@@ -1,0 +1,1 @@
+# #31 - Icon Pick up object hand
