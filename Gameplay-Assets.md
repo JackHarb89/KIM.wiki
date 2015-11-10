@@ -1,8 +1,25 @@
 # Gameplay Assets  
 
-**#1 - Door**
-**#2 - Door Control**
-**#3 - Object**  
-**#4 - Walk-Man/ Ghettoblaster**  
-**#5 - Clothes-Locker**  
-**#6 - Battery**  
+## Puzzle 1: Personal Quarters
+<Table Border=0>
+<TR>
+<TH>#2</TH>
+<TD>Doorcontrol-Panel</TD>
+</TR>
+<TR>
+<TH>#4</TH>
+<TD>Screwdriver</TD>
+</TR>
+<TR>
+<TH>#5</TH>
+<TD>Ghettoblaster</TD>
+</TR>
+<TR>
+<TH>#8</TH>
+<TD>Battery</TD>
+</TR>
+<TR>
+<TH>#47</TH>
+<TD>Screw</TD>
+</TR>
+</TABLE>
