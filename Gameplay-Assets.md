@@ -16,7 +16,7 @@
 </TR>
 <TR>
 <TH>#8</TH>
-<TD>Battery</TD>
+<TD>href="https://github.com/JackHarb89/KIM/wiki/%234---Screwdriver">Battery</a></TD>
 </TR>
 <TR>
 <TH>#47</TH>
