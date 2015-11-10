@@ -1,0 +1,1 @@
+# #35 - Icon open object hand
