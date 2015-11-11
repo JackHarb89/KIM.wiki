@@ -12,8 +12,3 @@ after succeeding
 
 **T**: Thomas expresses being happy with the aid of K.I.M. helping with problem solving and missing Kimberly because of the nature and design of their mission.  
 
-**Optional_StoryPiece-The Tour Around The House** 
-Thomas is going through the corridor (with the other rooms sealed) of the Calypso  
-_(Puzzle to open the other rooms),_  
-letting information about himself, the mission and the ship slipping out and leaving  
-_a flower on the pilot desk for his wife_
