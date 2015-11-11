@@ -5,7 +5,7 @@
 **_Possible Puzzles_**  
 
 
-**Optional_StoryPiece-The Tour Around The House** 
+**StorySeg_01.5** 
 
 Thomas is going through the corridor (with the other rooms sealed) of the Calypso
 (Puzzle to open the other rooms),
