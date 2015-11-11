@@ -1,3 +1,10 @@
+# StorySeg_01.5
+**Thomas:.........T**  
+**Kimberly:........K**  
+**KIM:................I**  
+**_Possible Puzzles_**  
+
+
 **Optional_StoryPiece-The Tour Around The House** 
 
 Thomas is going through the corridor (with the other rooms sealed) of the Calypso
