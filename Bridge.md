@@ -4,8 +4,8 @@ The Bridge (Section 1) of the Calypso is also based off the space shuttles cockp
   
  
   
-![](https://drive.google.com/open?id=0B2hBOHdKgTjyQ2xmQm1rR1NiY3c)  
+![](http://imgur.com/9uQ1KAj)  
   
   
 
-![](https://drive.google.com/open?id=0B2hBOHdKgTjyY2FmanZBMTN0WVE)
+![](http://imgur.com/T9TR8Fw)
