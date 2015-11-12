@@ -14,7 +14,7 @@ after succeeding
 
 **Room: [Personal Quarters](https://github.com/JackHarb89/KIM/wiki/Personal-Quarters)**
 
-**Objective: Find a way to escape your quarters!** 
+## **Objective: Find a way to escape your quarters!** 
 
 ### Puzzle 1.0:
 ### Without power the player can't open the door.  
