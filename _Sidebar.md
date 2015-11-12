@@ -15,8 +15,7 @@
 3.2 [Interface Images](https://github.com/JackHarb89/KIM/wiki/Interface-Images#interace-images)      
 3.3 [Controlls](https://github.com/JackHarb89/KIM/wiki/Controlls#controlls)  
 3.4 [Calypso Spaceship Overview](https://github.com/JackHarb89/KIM/wiki/Calypso-Spaceship-Overview)   
-3.5 [Puzzle List](https://github.com/JackHarb89/KIM/wiki/Puzzle-List#puzzle-list)  
-3.6 [Level Skizzen](https://github.com/JackHarb89/KIM/wiki/Level-Skizzen#level-skizzen) 
+3.5 [Level Skizzen](https://github.com/JackHarb89/KIM/wiki/Level-Skizzen#level-skizzen) 
 
 ## 4. Art
 4.1 [Artbible](https://github.com/JackHarb89/KIM/wiki/Art-Bible#art-bible-kim)   
