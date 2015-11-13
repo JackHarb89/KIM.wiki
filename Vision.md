@@ -26,4 +26,4 @@ While further inspecting the room, I find a case with an energy-capsule. It seem
 ## Unique Selling Points
 * Thrilling and engaging story with a real voice actor leading through the game as AI  
 * Space Adventure with realistic NASA architecture  
-![](http://i.imgur.com/T4udmRJ.png)
+
