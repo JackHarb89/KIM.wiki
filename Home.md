@@ -2,4 +2,4 @@ Welcome to the KIM wiki!
  
   
   
-![](https://i.ytimg.com/vi/LCVIbjmMOOI/maxresdefault.jpg)
+![](http://goo.gl/1r9KHW)
