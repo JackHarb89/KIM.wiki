@@ -4,7 +4,7 @@
 **KIM:**  Voice,over board system
 **_Possible Puzzles_**  
 
-StorySeg_01 - The outside hull of the Calypso has been breached; Thomas wakes up to warning sirens and havoc lights and K.I.M. informing him about the conditions.
+StorySeg_01 - The outside hull of the Calypso has been breached; Thomas wakes up in the cabin to warning sirens and havoc lights and K.I.M. informing him about the conditions.
 
 
 ***
