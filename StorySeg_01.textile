@@ -9,7 +9,8 @@ StorySeg_01 - The outside hull of the Calypso has been breached; Thomas wakes up
 
 ***
 KIM
-(onRepeat) “Emergency protocol code C4: Breach of outer hull;
+_(onRepeat)_ 
+“Emergency protocol code C4: Breach of outer hull;
 on-board power supply failure; 
 remainig system utility power conducted according to emergency protocol C4;
 all outer sections sealed”
@@ -17,24 +18,24 @@ all outer sections sealed”
 Thomas
 “What?! No. No. No. Ahm…Damn...”
 
-(to KIM) “what are my options?”
+_(to KIM)_“what are my options?”
 “alright, I´m awake - turn off the buzzer, will you?!”
 
 The siren alarm stops
 
 KIM
-“Your only viable option towards regaining normal status currently is… (pauses as if calculating) the recovery of the on-board power supply to full functionality.”
+“Your only viable option towards regaining normal status currently is… _(pauses as if calculating)_ the recovery of the on-board power supply to full functionality.”
 
 Thomas
 “I´ve got to get the power supply running again.”
 
 
 Thomas:
-(finding the door locked) “Hm, this is bad. If I can´t get out how do I turn the power back on again?”
+_(finding the door locked)_ “Hm, this is bad. If I can´t get out how do I turn the power back on again?”
 		
-(if idle) “I really need to get on the other side of this door!”
+_(if idle)_ “I really need to get on the other side of this door!”
 	
-(if idle) “Okay, how do I get past this door?”
+_(if idle)_ “Okay, how do I get past this door?”
 
 ***
 
@@ -48,29 +49,29 @@ Assets needed:
 ###### Asset-Skizze
 ![](http://i.imgur.com/RCF5Tgm.png)
 
-### Puzzle 1.0:
-### Without power the player can't open the door.
+**Puzzle 1.0:**
+Without power the player can't open the door.
 
 
 ***
 KIM:
 “The Door Control operates with an electric current of a voltage no greater than 12 volts...”
 
-Thomas: (impacient, sarcastic) 
+Thomas: _(impacient, sarcastic)_ 
 ”well, you live you learn I guess” 
 
 KIM:
 “When applied any source of electric energy of the given specifications can help you open the door.”
 
 Thomas:
-“...and how do I get that source of electric energy (mimicking KIM)?!”
+“...and how do I get that source of electric energy _(mimicking KIM)_?!”
 
 “Hang on, I need to find some source of energy”
  
 
 ***
 
-### Puzzle 1.1:
+**Puzzle 1.1:**
 The player needs to locate an Object in the room in order to pry open the console by the door and gain access to the electronics and restore power.  
   
 When the player has acquired the batteries the player will be able to insert them into the door control and thus restore power to the door.  
@@ -86,10 +87,10 @@ The player needs to search the Quarters for #3 - Screwdriver
 Thomas:
 “This won´t open without using some proper tool.”
 
-(using a random object) “No, really, I need to find me some decent tool”
+_(using a random object)_ “No, really, I need to find me some decent tool”
 
-(finding the srew-driver) “well, well - now look at this; you look useful”
-(in the screw-driver´s voice) “screw you!”
+_(finding the srew-driver)_ “well, well - now look at this; you look useful”
+_(in the screw-driver´s voice)_ “screw you!”
 
 ***
   
@@ -100,9 +101,9 @@ The the player is able to open the #2 - Door Control using the #3 - Screwdriver
 ***
 
 Thomas
-(failing on door control) “oh, come on, Thomas, even you can do this”
+_(failing on door control)_ “oh, come on, Thomas, even you can do this”
 
-(success) “hey, I´m the handy man. The handy man can.”
+_(success)_ “hey, I´m the handy man. The handy man can.”
 
 “Oh, right… source of energy… where are you?”
 
@@ -114,12 +115,12 @@ No power the player needs to use #3 - Screwdriver to open  #7 - Storage-Locker 1
 
 ***
 
-(findig his locker jammed) “you´ve got be kidding me - a gazillion dollar space ship. And this locker ... jammed - like always. Alright let´s see if there´s something pointy around here.”
+_(findig his locker jammed)_ “you´ve got be kidding me - a gazillion dollar space ship. And this locker ... jammed - like always. Alright let´s see if there´s something pointy around here.”
 
-(turned towards Kimberly´s locker) “the wife´s locker - maybe I´ll take a look. I mean it´s an emergency an´all”
+_(turned towards Kimberly´s locker)_ “the wife´s locker - maybe I´ll take a look. I mean it´s an emergency an´all”
 
 Kimberly
-(prerecorded)
+_(prerecorded)_
 “Hi Honey, when you see this it means you´re opening my locker. So you either are doing something you really shouldn´t be doing or you are doing it because you really have to.
 So if you´re in some sort of crisis check the tutorial videos I left you with, these cover for some emergency scenarios. In case you cannot access them from the server you can find the data on the mainframe in Room3.
 In case you should be unable to solve whatever it is you may have ran into - wake me up. As your commanding officer I should make the executive decisions if need be.
@@ -131,11 +132,11 @@ Thomas
 
 “What´s with all that diary stuff I wonder”
 
-(prying open the locker) “Rocket science - you can´t beat it”
+_(prying open the locker)_ “Rocket science - you can´t beat it”
 
-(after opening his locker) “Okay, I won´t close it. Not ever again, can´t be bothered anymore”
+_(after opening his locker)_ “Okay, I won´t close it. Not ever again, can´t be bothered anymore”
 
-(finding the boom box) “See what I got!”
+_(finding the boom box)_ “See what I got!”
 
 
 ***
@@ -147,7 +148,7 @@ The player needs to investigate the #5 - Ghettoblaster to find the #4 - Battery
 ***
 
 Thomas
-(found the battery, extracts it) “The battery… ´counts as source of energy in my book. Fingers crossed it´s not down again.”
+_(found the battery, extracts it)_ “The battery… ´counts as source of energy in my book. Fingers crossed it´s not down again.”
 
 
 ***
@@ -160,16 +161,16 @@ The player can now use the #4 - Battery on the #2 - Door Control to restore powe
 ***
 
 Thomas
-(applying battery to door control) “Please work, please work, please work, please 
+_(applying battery to door control)_ “Please work, please work, please work, please 
 work…”
 
 KIM
 “Manual electric door override. Please regard: all outer sections sealed”
 
 Thomas
-(success) “ Yessss. Freedom”
+_(success)_ “ Yessss. Freedom”
 
-(to KIM) “What next?”
+_(to KIM)_ “What next?”
 
 KIM
 “The on-board power supply …
@@ -194,7 +195,7 @@ Thomas
 “Man, I miss Kimberly. This computer may emulate her voice but that´s no replacement whatsoever. Those weekly turns in cryo-sleep really are the worst idea.”
 
 
-Randoms
+**Randoms**
 
 Thomas
 
