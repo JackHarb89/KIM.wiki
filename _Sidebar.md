@@ -35,4 +35,4 @@
 5.4[Meeting-Summery](https://github.com/JackHarb89/KIM/wiki/Meeting---Summery) <br>
 
 ## 6. Development
-6.1 [Compiling the Project](https://calendar.google.com/calendar/embed?src=064hpb395u8d6ibicdmhs96fbg%40group.calendar.google.com&ctz=Europe/Berlin)<br>
+6.1 [Compiling the Project](https://github.com/JackHarb89/KIM/wiki/Compiling-the-Project)<br>
