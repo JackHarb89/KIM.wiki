@@ -3,7 +3,7 @@
 This is a step by step tutorial what to do, if you can not open the project.
 Close open unreal projects or anything else with our unreal project related.
 
-1. **Install **one of these : **Visual Studio 2012/2013/2015**
+1. **Install** one of these: **Visual Studio 2012/2013/2015**
 2. **Right-Click** on **KIM.uproject** (Root/Project/KIM.uproject)
 3. **Click** on "**Generate Visual Studio project files**" in the context menu
 4. **Open KIM.sln** with Visual Studio
