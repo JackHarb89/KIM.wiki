@@ -10,6 +10,7 @@
 2.2 [Plot](https://github.com/JackHarb89/KIM/wiki/Plot#plot)<br>
 2.3 [Character](https://github.com/JackHarb89/KIM/wiki/Character#3-character) <br> 
 2.4 [Story Seg List](https://github.com/JackHarb89/KIM/wiki/Story-Seg-List#story-seg-list)<br>
+2.5 [World Lore]
 
 #### 3.Gameplay
 3.1 [Gameloop](https://github.com/JackHarb89/KIM/wiki/Gameloop#gameloop)<br>
