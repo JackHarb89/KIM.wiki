@@ -15,6 +15,5 @@ Variable Specific Impulse Magnetoplasma Rocket (VASIMR)
 
 
   
-Artificial gravity centrifugal force
-  
+Artificial gravity centrifugal force ring-shaped spacecraft with a radius of 250 meters. This ring would need to turn about twice a minute for astronauts within the spacecraft to experience 1 G.
   
