@@ -15,5 +15,6 @@ Variable Specific Impulse Magnetoplasma Rocket (VASIMR)
 
 
   
+Artificial gravity centrifugal force
   
   
