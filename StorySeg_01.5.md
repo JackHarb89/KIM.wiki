@@ -8,7 +8,7 @@
 **StorySeg_01.5**  
   
   
-The player  
+The player has now escaped the qutores  
 
 
 
