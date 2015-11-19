@@ -11,7 +11,7 @@
 The player has now escaped from the Personal Quarters and finds him/her self in the ships corridor.  
   
   
-### Objective: Redirect the power so that the Brige can be accessed.    
+### Objective: Redirect the power so that the Bridge can be accessed.    
  
 
 <Table Border=0.2><TR><TH>Assets #</TH><TH>Assets needed</TH><TH>Description</TH></TR><TR><TH>#39</TH> <TH><a href="https://github.com/JackHarb89/KIM/wiki/%2339-Door-Normal">Door</a></TH><TD></TD></TR><TR><TH>#2</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%232---Doorcontrol-Panel">Door Control</a></TH><TD></TD></TR><TR><TH>#52</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%2352-Monitor">Monitor</a></TH><TD></TD></TR></TABLE>  
