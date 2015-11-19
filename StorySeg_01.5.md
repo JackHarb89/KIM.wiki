@@ -15,9 +15,9 @@ The player has now escaped from the Personal Quarters and finds him/her self in 
   
   
   
-**Step: 01** The Player needs to check the Door Controls to find out what power type and how much power the Door needs.  
+**Step: 01** The Player needs to check the Door Controls to find out what power type and how much of that type the Door needs.  
    
-**Step: 02**  
+**Step: 02** The player Now needs to locate the Monitor that is use to manege the power distribution.   
   
 **Step: 03**  
 **Step: 04**  
