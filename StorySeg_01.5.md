@@ -18,8 +18,10 @@ The player has now escaped from the Personal Quarters and finds him/her self in 
    
 **Step: 02** The player Now needs to locate the Monitor(s) that is use to manege the power distribution.   
   
-**Step: 03** When the player has located the Monitor(s)   
+**Step: 03** When the player has located the Monitor(s). The player interacts with the Power management UI on the monitor to find out   
+  
 **Step: 04**  
+   
 **Step: 05**  
 **Step: 06**  
 **Step: 07**  
