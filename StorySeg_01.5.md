@@ -11,7 +11,7 @@ The player has now escaped from the Personal Quarters and finds him/her self in 
   
   
   
-<Table Border=0.2><TR><TH>Assets #</TH><TH>Assets needed</TH><TH>Description</TH></TR><TR><TH>#39</TH> <TH><a href="https://github.com/JackHarb89/KIM/wiki/%2339-Door-Normal">Door</a></TH><TD>The Door opens when the player finds a way to restore power to the door.</TD></TR><TR><TH>#2</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%232---Doorcontrol-Panel">Door Control</a></TH><TD>The Door Control show the player what power type and how much of that power the Door needs.</TD></TR><TR><TH>#52</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%2352-Monitor">Monitor</a></TH><TD>The Monitor</TD></TR></TABLE>  
+<Table Border=0.2><TR><TH>Assets #</TH><TH>Assets needed</TH><TH>Description</TH></TR><TR><TH>#39</TH> <TH><a href="https://github.com/JackHarb89/KIM/wiki/%2339-Door-Normal">Door</a></TH><TD>The Door opens when the player finds a way to restore power to the door.</TD></TR><TR><TH>#2</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%232---Doorcontrol-Panel">Door Control</a></TH><TD>The Door Control show the player what power type and how much of that power the Door needs.</TD></TR><TR><TH>#52</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%2352-Monitor">Monitor</a></TH><TD>The Monitor(s) show the player the power information of all the Doors and enable the player to use the Power interface to redirect power from one of the ships systems to the other.</TD></TR></TABLE>  
   
   
   
