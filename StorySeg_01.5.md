@@ -22,7 +22,7 @@ The player has now escaped from the Personal Quarters and finds him/her self in 
   
 **Step: 04** When the player has selected a subsystem to redirect power from a mini-game/timing event will trigger that uses the power bars displayed on the Monitor.  
    
-**Step: 05** The player  
+**Step: 05** The player now needs to time the button activate so that the power is redistributed at the right power level and right power type.  
 
  
 **Step: 06**  
