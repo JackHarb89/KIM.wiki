@@ -14,4 +14,17 @@ The player has now escaped from the Personal Quarters and finds him/her self in 
 ### Objective:   
  
 
-<Table Border=0.2><TR><TH>Assets #</TH><TH>Assets needed</TH><TH>Description</TH></TR><TR><TH>#39</TH> <TH><a href="https://github.com/JackHarb89/KIM/wiki/%2339-Door-Normal">Door</a></TH><TD></TD></TR><TR><TH>#2</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%232---Doorcontrol-Panel">Door Control</a></TH><TD></TD></TR><TR><TH>#52</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%2352-Monitor">Monitor</a></TH><TD></TD></TR></TABLE>
+<Table Border=0.2><TR><TH>Assets #</TH><TH>Assets needed</TH><TH>Description</TH></TR><TR><TH>#39</TH> <TH><a href="https://github.com/JackHarb89/KIM/wiki/%2339-Door-Normal">Door</a></TH><TD></TD></TR><TR><TH>#2</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%232---Doorcontrol-Panel">Door Control</a></TH><TD></TD></TR><TR><TH>#52</TH><TH><a href="https://github.com/JackHarb89/KIM/wiki/%2352-Monitor">Monitor</a></TH><TD></TD></TR></TABLE>  
+  
+  
+  
+Step: 01  
+Step: 02  
+Step: 03  
+Step: 04  
+Step: 05  
+Step: 06  
+Step: 07  
+Step: 08  
+Step: 09
+Step: 10
