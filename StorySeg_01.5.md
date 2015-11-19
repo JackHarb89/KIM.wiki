@@ -22,11 +22,6 @@ The player has now escaped from the Personal Quarters and finds him/her self in 
   
 **Step: 04** When the player has selected a subsystem to redirect power from a mini-game/timing event will trigger that uses the power bars displayed on the Monitor.  
    
-**Step: 05** The player now needs to time the button activate so that the power is redistributed at the right power level and right power type.  
+**Step: 05** The player now needs to time the button activation so that the power is redistributed at the right power level and right power type to the Door.    
 
- 
-**Step: 06**  
-**Step: 07**  
-**Step: 08**  
-**Step: 09**  
-**Step: 10**
+**Step: 06** The player can now activate the Door and access the Bridge.   
