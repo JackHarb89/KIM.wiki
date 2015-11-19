@@ -8,7 +8,9 @@
 **StorySeg_01.5**  
   
   
-The player has now escaped the qutores  
+The player has now escaped from the Personal Quarters and finds him/her self in the ships corridor. 
+
+  
 
 
 
