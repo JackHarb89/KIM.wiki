@@ -15,8 +15,10 @@ The player has now escaped from the Personal Quarters and finds him/her self in 
   
   
   
-Step: 01   
+Step: 01 The Player needs to check the Door Controls to find out what power type and how much power the Door needs.  
+   
 Step: 02  
+  
 Step: 03  
 Step: 04  
 Step: 05  
