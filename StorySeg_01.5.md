@@ -15,7 +15,7 @@ The player has now escaped from the Personal Quarters and finds him/her self in 
   
   
   
-Step: 01  
+Step: 01   
 Step: 02  
 Step: 03  
 Step: 04  
