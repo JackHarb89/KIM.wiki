@@ -9,7 +9,7 @@
 
 **Ship Propulsion**  
   
-<a href="https://www.youtube.com/watch?v=2p_8gx-XHJo">Ion Drive</a> How to go to space explained the easy way.  
+<a href="https://www.youtube.com/watch?v=2p_8gx-XHJo">How to go to space explained the easy way.</a>   
 
 <a href="https://www.newscientist.com/article/dn17476-ion-engine-could-one-day-power-39-day-trips-to-mars/">Ion Drive</a> 39 days to Mars  
   
