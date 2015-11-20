@@ -22,12 +22,7 @@
 ## 4. Art
 4.1 [Artbible](https://github.com/JackHarb89/KIM/wiki/Art-Bible#art-bible-kim)   
 4.2 [Assetlist](https://github.com/JackHarb89/KIM/wiki/Asset-List)  
-   4.2.1 [Gamplay Assets](https://github.com/JackHarb89/KIM/wiki/Gameplay-Assets#gameplay-assets)  
-   4.2.2 [Story Assets](https://github.com/JackHarb89/KIM/wiki/Story-Assets#story-assets)  
-   4.2.3 [Props](https://github.com/JackHarb89/KIM/wiki/Props#props)  
-   4.2.4 [Ship Structure](https://github.com/JackHarb89/KIM/wiki/Ship-Structures#ship-structures) <br>
-4.2.5 [User Interface](https://github.com/JackHarb89/KIM/wiki/User-Interface) <br>
-4.2.6 [Guidence](https://github.com/JackHarb89/KIM/wiki/Guidence)
+ 
 
 ## 5. PRODUCTION
 5.1 [Team Calendar ](https://calendar.google.com/calendar/embed?src=064hpb395u8d6ibicdmhs96fbg%40group.calendar.google.com&ctz=Europe/Berlin)<br>
