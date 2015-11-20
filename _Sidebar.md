@@ -13,10 +13,9 @@
 2.5 [World Lore](https://github.com/JackHarb89/KIM/wiki/World-Lore)<br>
 
 ## 3.Gameplay
-3.1 [Gameloop](https://github.com/JackHarb89/KIM/wiki/Gameloop#gameloop)<br>
-3.2 [Interface Images](https://github.com/JackHarb89/KIM/wiki/Interface-Images#interace-images)      
-3.3 [Controlls](https://github.com/JackHarb89/KIM/wiki/Controlls#controlls)  
-3.4 [Calypso Spaceship Overview](https://github.com/JackHarb89/KIM/wiki/Calypso-Spaceship-Overview)   
+3.1 [Interface Images](https://github.com/JackHarb89/KIM/wiki/Interface-Images#interace-images)      
+3.2 [Controlls](https://github.com/JackHarb89/KIM/wiki/Controlls#controlls)  
+3.3 [Calypso Spaceship Overview](https://github.com/JackHarb89/KIM/wiki/Calypso-Spaceship-Overview)   
 
 
 ## 4. Art
