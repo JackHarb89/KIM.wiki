@@ -13,6 +13,9 @@ The dimensions are 14 meters by 30 meters and its mission is to transport variet
                  
 
 ###### Spaceship Room layout 
+![](http://i.imgur.com/lPdAjCb.png)
+
+###### Spaceship Room first layout 
 ![](http://i.imgur.com/wQKc2gO.jpg)
   
 ###### Spaceship Outside Concept  
