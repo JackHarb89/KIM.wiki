@@ -8,3 +8,5 @@
 3. [Meeting Summery: #3 - GD Meeting (05.11.2015)](https://github.com/JackHarb89/KIM/wiki/Meeting-Summery-%233) <br>
 
 1. [Meeting Summery: #4 - Sprint planing (09.11.2015)](https://github.com/JackHarb89/KIM/wiki/Meeting-Summery-%234) <br>
+
+1. [Meeting Summery: #5 - Sprint Abnahme (23.11.2015)](https://github.com/JackHarb89/KIM/wiki/Meeting-Summery-%235) <br>
