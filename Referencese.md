@@ -4,7 +4,7 @@ Alien: Isolation
 Aliens: Colonial Marines  
 Book of unwriten tales  
 The room (mobile game) 
-
+<a href="http://theportalwiki.com/wiki/Cores">Portal 1/2 AI cores</a> 
 #Movies:  
 <a href="http://www.imdb.com/title/tt3659388/">The Martian</a>  
 <a href="http://orig03.deviantart.net/40ff/f/2010/091/a/b/moon_sarang_station_3_by_generalpeer.jpg">Moon</a>  
