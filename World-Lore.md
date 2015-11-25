@@ -13,6 +13,7 @@ A.I.s have been created to perform analysis and compute the large amount of data
  
 Colonizing Mars has been a challenge due to the harsh surface conditions such as the atmosphere being non breathable and the lack of a magnetic field that leaves humans and equipment exposed to solar storms and radiation. This has beens solved by building bases partily underground and then covering them with a pressure dome to ensure that they are sealed.   
  
+     
 Sci Fi Science  
 
 <a href="https://www.youtube.com/watch?v=h_VBOB76oiQ">Galactic Colonization Part 1</a>
