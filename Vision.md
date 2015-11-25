@@ -1,5 +1,5 @@
 ## Vision Statement
-K.I.M. is a 3D first person environment puzzle adventure for one player. You are a  member of the team operating the NASA spaceship Calypso that has been significantly damaged on its way to Mars. K.I.M., an artificial intelligence, forces you to end the mission regardless of the potential death of the whole crew. Time is running! Solve all the puzzles to save your life.
+K.I.M. is a first person 3D environment puzzle adventure for one player. You are a Botany specialist working in a Mars surface research laboratory called Calypso. K.I.M., an artificial intelligence, has suffered a malfunction due to a solar storm and is not feeding you misinformation which puts for life and the base at risk.
 
 ## Facts
 Titel:............................K.I.M. - Kinetic Intelligent Memory  
