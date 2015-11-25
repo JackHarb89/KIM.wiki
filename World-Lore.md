@@ -1,5 +1,7 @@
 ## World Lore  
   
+Most technologies are at the level of 70s 80s tek but Humankind has established several Mars Bases and has constructed a Orbiting Facility. 
+ 
 <a href="https://theconversation.com/your-questions-answered-on-artificial-intelligence-49645">AI</a>  
  
 <a href="https://www.youtube.com/watch?v=qMyv7qLNe6g&ab_channel=discovery110">Colonizing Mars</a>  
