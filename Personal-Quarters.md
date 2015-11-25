@@ -5,18 +5,18 @@ This is the crew cabin (Section 2) of the ship it contains a assortment of thing
 <Table Border=0><TR><TH>StorySegment</TH><TH>Puzzle</TH></TR><TR><TD><a href="https://github.com/JackHarb89/KIM/wiki/StorySeg_01#storyseg_01">StorySEG_1</a></TD><TD><a href="https://github.com/JackHarb89/KIM/wiki/Puzzle-01:-Personal-Quarters#puzzle-01-personal-quarters">Puzzle1</a</TD></TR></TABLE>
 
 
-###### Personal Quarters White Box
+######<s>Personal Quarters White Box</s>
 ![](http://i.imgur.com/yNbATtE.png)          
 
-###### Tech Concept Personal Quarters
+######<s>Tech Concept Personal Quarters</s>
 ![](http://i.imgur.com/d5WZ3c7.png)
 
 
-###### Skizze Isometrische Ansicht
+######<s>Skizze Isometrische Ansicht</s>
 ![](http://i.imgur.com/OXmpOp5.png)
 
 
-###### Skizze Alt Topdown
+######<s>Skizze Alt Topdown</s>
 ![](http://i.imgur.com/Oo8JkvO.png)
 
 
