@@ -16,7 +16,7 @@
 ## 3.Gameplay
 3.1 [Interface Images](https://github.com/JackHarb89/KIM/wiki/Interface-Images#interace-images)      
 3.2 [Controlls](https://github.com/JackHarb89/KIM/wiki/Controlls#controlls)  
-3.3 [Calypso Spaceship Overview](https://github.com/JackHarb89/KIM/wiki/Calypso-Spaceship-Overview)   
+3.3 [Calypso Base Overview](https://github.com/JackHarb89/KIM/wiki/Calypso-Base-Overview)   
 
 
 ## 4. Art
