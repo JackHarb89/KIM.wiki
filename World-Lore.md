@@ -6,7 +6,7 @@ Mankind had to also develop new technologies to accomplish this feat. Such as A.
 
 <a href="https://theconversation.com/your-questions-answered-on-artificial-intelligence-49645">AI</a>  
  
-A.I.s have been created to perform analysis and compute the large amount of data that would otherwise impede human performance. A.Is have proven useful as the have the ability to asses situations nearly instantly an make the best locikal desistion this ability coppled with a Human assesment of the situation makes surface teams and outpost greatly more effective. 
+A.I.s have been created to perform analysis and compute the large amount of data that would otherwise impede human performance. A.Is have proven useful as the have the ability to asses situations nearly instantly an make the best logical desistion this ability coppled with a Human assesment of the situation makes surface teams and outpost greatly more effective. 
   
 <a href="https://www.youtube.com/watch?v=qMyv7qLNe6g&ab_channel=discovery110">Colonizing Mars</a>  
   
