@@ -20,7 +20,7 @@ Session Duration:......10 minutes
 
 ## Three Minutes of Gameplay
 
-The Player experiences key events on certain days of Thomas's life at the Rescher base and is faced with the haywired AI  
+The Player experiences key events on certain days of Thomas's life at the research base and is faced with the haywired AI  
   
 <s>K.I.M.´s voice blurs out of the speaker: “I detected a blackout in the system. Get us power. Now!”. Power for the emergency back-up of the spaceship only lasts for five minutes. I run towards the energy system console. It displays the current level of the ship´s power. The powerbar goes down quickly.  
 
