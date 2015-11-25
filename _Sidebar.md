@@ -26,9 +26,9 @@
 
 ## 5. PRODUCTION
 5.1 [Team Calendar ](https://calendar.google.com/calendar/embed?src=064hpb395u8d6ibicdmhs96fbg%40group.calendar.google.com&ctz=Europe/Berlin)<br>
-5.2[K.I.M. - KANBAN](https://docs.google.com/spreadsheets/d/1k9SB13GjNCl7AblW7gg5E9Vgz5MkbMnWBN_2V56IoUw/edit#gid=0)<br>
-5.3[K.I.M. - Product Backlog ](https://docs.google.com/spreadsheets/d/1A-OCiYs4ibWBDf-V4LJ_ADd07VlgqLwQAz2U0oKSoh0/edit?usp=drive_web)  <br>
-5.4[Meeting-Summery](https://github.com/JackHarb89/KIM/wiki/Meeting---Summery) <br>
+5.2 [K.I.M. - KANBAN](https://docs.google.com/spreadsheets/d/1k9SB13GjNCl7AblW7gg5E9Vgz5MkbMnWBN_2V56IoUw/edit#gid=0)<br>
+5.3 [K.I.M. - Product Backlog ](https://docs.google.com/spreadsheets/d/1A-OCiYs4ibWBDf-V4LJ_ADd07VlgqLwQAz2U0oKSoh0/edit?usp=drive_web)  <br>
+5.4 [Meeting-Summery](https://github.com/JackHarb89/KIM/wiki/Meeting---Summery) <br>
 
 ## 6. Development
 6.1 [Compiling the Project](https://github.com/JackHarb89/KIM/wiki/Compiling-the-Project)<br>
