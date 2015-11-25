@@ -1,4 +1,8 @@
 #StorySeg_01  
+
+Some assets and all the mechanism for the puzzles will still be used but none of the puzzles are upto date.  
+
+
 ## **Objective: Find a way to escape your quarters!** 
 **Thomas** Voice, First Person Player <br>
 **Kimberly** prerecorded, playing on monitor <br>
