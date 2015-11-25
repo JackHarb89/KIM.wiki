@@ -3,7 +3,7 @@
 **Kimberly:........K**  
 **KIM:................I**  
   
-#Aspects of this puzzle will be kept but the structure and steps will be completely different
+#Aspects of this puzzle will be kept but the structure and steps will be completely different See 2.1 Story Outline
  
 The player has now escaped from the Personal Quarters and finds him/her self in the ships corridor.  
   
