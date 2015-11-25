@@ -10,3 +10,5 @@
 1. [Meeting Summery: #4 - Sprint planing (09.11.2015)](https://github.com/JackHarb89/KIM/wiki/Meeting-Summery-%234) <br>
 
 1. [Meeting Summery: #5 - Sprint Abnahme (23.11.2015)](https://github.com/JackHarb89/KIM/wiki/Meeting-Summery-%235) <br>
+
+1. [Meeting Summery: #6 - Konzeption (24.11.2015)](https://github.com/JackHarb89/KIM/wiki/Meeting-Summery-%236) <br>
