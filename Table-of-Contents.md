@@ -6,7 +6,7 @@
 1.4 [Unique Selling Points](https://github.com/JackHarb89/KIM/wiki/Vision#unique-selling-points) <br> 
 
 ## 2.Story
-2.1 [Story Outliner](https://github.com/JackHarb89/KIM/wiki/Story#story-outliner)<br>
+2.1 [Story Outline](https://github.com/JackHarb89/KIM/wiki/Story-Synopsis)<br>
 2.2 [Plot](https://github.com/JackHarb89/KIM/wiki/Plot#plot)<br>
 2.3 [Character](https://github.com/JackHarb89/KIM/wiki/Character#3-character) <br> 
 2.4 [Story Seg List](https://github.com/JackHarb89/KIM/wiki/Story-Seg-List#story-seg-list)<br>
