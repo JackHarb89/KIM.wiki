@@ -1,9 +1,8 @@
 ## World Lore  
   
-Most technologies are at the level of 70s 80s tek but Humankind has established several Mars Bases and has constructed an Orbiting Facility to support the growing infrastructure on Mars surface. 
+Most technologies are at the level of 70s 80s tek but Humankind has established several Mars Bases and has constructed an Orbiting Facility to support the growing infrastructure on Mars surface. Mankind had to also develop new technologies to accomplish this feat. Such as A.I.s to assist Humans on long space journeys and on the surface of Mars.   
 
- 
- 
+  
 <a href="https://theconversation.com/your-questions-answered-on-artificial-intelligence-49645">AI</a>  
  
 <a href="https://www.youtube.com/watch?v=qMyv7qLNe6g&ab_channel=discovery110">Colonizing Mars</a>  
