@@ -1,4 +1,4 @@
-Welcome to the KIM wiki!
+Welcome to the K.I.M. wiki!
  
 
 
