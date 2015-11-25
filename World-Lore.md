@@ -8,10 +8,11 @@ Mankind had to also develop new technologies to accomplish this feat. Such as A.
  
 A.I.s have been created to perform analysis and compute the large amount of data that would otherwise impede human performance. A.Is have proven useful as the have the ability to asses situations nearly instantly an make the best logical desistion this ability coppled with a Human assesment of the situation makes surface teams and outpost greatly more effective.
 
-Colonizing Mars 
   
 <a href="https://www.youtube.com/watch?v=qMyv7qLNe6g&ab_channel=discovery110">Colonizing Mars</a>  
-  
+ 
+Colonizing Mars has been a challenge due to the harsh surface conditions such as the atmosphere being non breathable and the lack of a magnetic field that leaves humans and equipment exposed to solar storms / radiation.  
+ 
 Sci Fi Science  
 
 <a href="https://www.youtube.com/watch?v=h_VBOB76oiQ">Galactic Colonization Part 1</a>
