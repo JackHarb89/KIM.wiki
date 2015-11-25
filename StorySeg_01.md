@@ -4,38 +4,38 @@
 **Kimberly** prerecorded, playing on monitor <br>
 **KIM:**  Voice,over board system <br>
 **_Possible Puzzles_**  
-
+<s>
 StorySeg_01 - The outside hull of the Calypso has been breached; Thomas wakes up in the cabin to warning sirens and havoc lights and K.I.M. informing him about the conditions.
-
+</s>
 
 ***
-KIM
+<s>KIM
 _(onRepeat)_ 
 “Emergency protocol code C4: Breach of outer hull;
 on-board power supply failure; 
 remainig system utility power conducted according to emergency protocol C4;
 all outer sections sealed”
 
-Thomas
+<s>Thomas
 “What?! No. No. No. Ahm…Damn...”
 
-_(to KIM)_“what are my options?”
+<s>_(to KIM)_“what are my options?”
 “alright, I´m awake - turn off the buzzer, will you?!”
 
-The siren alarm stops
+<s>The siren alarm stops
 
-KIM
+<s>KIM
 “Your only viable option towards regaining normal status currently is… _(pauses as if calculating)_ the recovery of the on-board power supply to full functionality.”
 
-“I´ve got to get the power supply running again.”
+<s>“I´ve got to get the power supply running again.”
 
 
-Thomas:
-_(finding the door locked)_ “Hm, this is bad. If I can´t get out how do I turn the power back on again?”
+<s>Thomas:
+<s>_(finding the door locked)_ “Hm, this is bad. If I can´t get out how do I turn the power back on again?”
 		
-_(if idle)_ “I really need to get on the other side of this door!”
+<s>_(if idle)_ “I really need to get on the other side of this door!”
 	
-_(if idle)_ “Okay, how do I get past this door?”
+<s>_(if idle)_ “Okay, how do I get past this door?”
 
 ***
 
@@ -45,77 +45,77 @@ _(if idle)_ “Okay, how do I get past this door?”
 !http://i.imgur.com/RCF5Tgm.png!
 
 ## **Puzzle 1.0:**
-Without power the player can't open the door.
+<s>Without power the player can't open the door.
 
 
 ***
-KIM:
+<s>KIM:
 “The Door Control operates with an electric current of a voltage no greater than 12 volts...”
 
-Thomas: _(impacient, sarcastic)_ 
+<s>Thomas: _(impacient, sarcastic)_ 
 ”well, you live you learn I guess” 
 
-KIM:
+<s>KIM:
 “When applied any source of electric energy of the given specifications can help you open the door.”
 
-Thomas:
+<s>Thomas:
 “...and how do I get that source of electric energy _(mimicking KIM)_?!”
 
-“Hang on, I need to find some source of energy”
+<s>“Hang on, I need to find some source of energy”
  
 
 ***
 
 ### Puzzle 1.1: <br>
-The player needs to locate an Object in the room in order to pry open the console by the door and gain access to the electronics and restore power.  
+<s>The player needs to locate an Object in the room in order to pry open the console by the door and gain access to the electronics and restore power.  
  
-When the player has acquired the batteries the player will be able to insert them into the door control and thus restore power to the door.  
+<s>When the player has acquired the batteries the player will be able to insert them into the door control and thus restore power to the door.  
    
 ## **Puzzle Step by Step**  
  
 **Step: 01**  
   
-The player needs to search the Quarters for #3 - Screwdriver  
+<s>The player needs to search the Quarters for #3 - Screwdriver  
 
 ***
 
-Thomas:
+<s>Thomas:
 “This won´t open without using some proper tool.”
 
-_(using a random object)_ “No, really, I need to find me some decent tool”
+<s>_(using a random object)_ “No, really, I need to find me some decent tool”
 
-_(finding the srew-driver)_ “well, well - now look at this; you look useful”
-_(in the screw-driver´s voice)_ “screw you!”
+<s>_(finding the srew-driver)_ “well, well - now look at this; you look useful”
+<s>_(in the screw-driver´s voice)_ “screw you!”
 
 ***
  
 **Step: 02**  
   
-The the player is able to open the #2 - Door Control using the #3 - Screwdriver 
+<s>The the player is able to open the #2 - Door Control using the #3 - Screwdriver 
 
 ***
 
 Thomas
-_(failing on door control)_ “oh, come on, Thomas, even you can do this”
+<s>_(failing on door control)_ “oh, come on, Thomas, even you can do this”
 
-_(success)_ “hey, I´m the handy man. The handy man can.”
+<s>_(success)_ “hey, I´m the handy man. The handy man can.”
 
-“Oh, right… source of energy… where are you?”
+<s>“Oh, right… source of energy… where are you?”
 
 ***
   
 **Step: 03** 
 
-No power the player needs to use #3 - Screwdriver to open  #7 - Storage-Locker 1 and (2 Kimberly"s locker) to find #5 - Ghettoblaster which has #4 - Battery that can be use on the #2 - Door Control to open it.  
+<s>No power the player needs to use #3 - Screwdriver to open  #7 - Storage-Locker 1 and (2 Kimberly"s locker) to find #5 - Ghettoblaster which has #4 - Battery that can be use on the #2 - Door Control to open it.  
 
 ***
 
-_(findig his locker jammed)_ “you´ve got be kidding me - a gazillion dollar space ship. And this locker ... jammed  like always. Alright let´s see if there´s something pointy around here.”
+<s>_(findig his locker jammed)_ “you´ve got be kidding me - a gazillion dollar space ship. And this locker ... jammed  like always. Alright let´s see if there´s something pointy around here.”
 
-_(turned towards Kimberly´s locker)_ “the wife´s locker - maybe I´ll take a look. I mean it´s an emergency an´all”
+<s>_(turned towards Kimberly´s locker)_ “the wife´s locker - maybe I´ll take a look. I mean it´s an emergency an´all”
 
 Kimberly
-_(prerecorded)_
+<s>_(prerecorded)_
 “Hi Honey, when you see this it means you´re opening my locker. So you either are doing something you really shouldn´t be doing or you are doing it because you really have to.
 -So if you´re in some sort of crisis check the tutorial videos I left you with, these cover for some emergency scenarios. In case you cannot access them from the server you can find the data on the mainframe in Room3.
 In case you should be unable to solve whatever it is you may have ran into - wake me up. As your commanding officer I should make the executive decisions if need be.
@@ -123,26 +123,26 @@ IF you should not be in trouble though - the other, personal videos I uploaded t
 
 Thomas
 
-“Hm…all videos here are tagged personal. The tutorial stuff I really need watch on the mainframe.”
+<s>“Hm…all videos here are tagged personal. The tutorial stuff I really need watch on the mainframe.”
 
-“What´s with all that diary stuff I wonder”
+<s>“What´s with all that diary stuff I wonder”
 
-_(prying open the locker)_ “Rocket science - you can´t beat it”
+<s>_(prying open the locker)_ “Rocket science - you can´t beat it”
 
-_(after opening his locker)_ “Okay, I won´t close it. Not ever again, can´t be bothered anymore”
+<s>_(after opening his locker)_ “Okay, I won´t close it. Not ever again, can´t be bothered anymore”
 
-_(finding the boom box)_ “See what I got!”
+<s>_(finding the boom box)_ “See what I got!”
 
 
 ***
  
 **Step: 04**  
   
-The player needs to investigate the #5 - Ghettoblaster to find the #4 - Battery  
+<s>The player needs to investigate the #5 - Ghettoblaster to find the #4 - Battery  
 
 ***
 
-Thomas
+<s>Thomas
 _(found the battery, extracts it)_ “The battery… ´counts as source of energy in my book. Fingers crossed it´s not down again.”
 
 
@@ -151,43 +151,43 @@ _(found the battery, extracts it)_ “The battery… ´counts as source of energ
 
 **Step: 05**  
   
-The player can now use the #4 - Battery on the #2 - Door Control to restore power and open it to escape the room.  
+<s>The player can now use the #4 - Battery on the #2 - Door Control to restore power and open it to escape the room.  
 
 ***
 
-Thomas
+<s>Thomas
 _(applying battery to door control)_ “Please work, please work, please work, please 
 work…”
 
-KIM
+<s>KIM
 “Manual electric door override. Please regard: all outer sections sealed”
 
-Thomas
+<s>Thomas
 _(success)_ “ Yessss. Freedom”
 
-_(to KIM)_ “What next?”
+<s>_(to KIM)_ “What next?”
 
-KIM
+<s>KIM
 “The on-board power supply …
 
-Thomas
+<s>Thomas
 “Well. But that´s just that one button, right?”
 
-KIM
+<s>KIM
 “Right.”
 
-He hits the button and power on board is up again.
+<s>He hits the button and power on board is up again.
 
-Thomas
+vThomas
 “That is some helpful computer, gotta say. I mean I was clearly the genius here, finding a battery but… you´ve come up with some clever ideas.”
 
-KIM
+<s>KIM
 “That is correct.”
 
-Thomas
+<s>Thomas
 “And so without false modesty, how refreshing.”
 
-“Man, I miss Kimberly. This computer may emulate her voice but that´s no replacement whatsoever. Those weekly turns in cryo-sleep really are the worst idea.”
+<s>“Man, I miss Kimberly. This computer may emulate her voice but that´s no replacement whatsoever. Those weekly turns in cryo-sleep really are the worst idea.”
 
 
 **Randoms**
