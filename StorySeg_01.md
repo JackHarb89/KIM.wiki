@@ -1,6 +1,6 @@
 #StorySeg_01  
 
-#Some assets and all the mechanism for the puzzles will still be used but none of the puzzles and story are upto date. See Story Outline  
+#Some assets and all the mechanism for the puzzles will still be used but none of the puzzles and story are upto date. See 2.1 Story Outline  
 
 
 ## **Objective: Find a way to escape your quarters!** 
