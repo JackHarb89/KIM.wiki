@@ -7,12 +7,12 @@
 
 **StorySeg_08 –**   
 
-aftermath Kimberly reaches Com at the pilot desk and can communicate with Thomas now when he is in the dock wearing the suit´s helmet including a video signal  
+<s>aftermath Kimberly reaches Com at the pilot desk and can communicate with Thomas now when he is in the dock wearing the suit´s helmet including a video signal  
 
-**I**:  K.I.M. controlling all on-board communications can be heard on the other devices, it sounds clearly damaged  
+<s>**I**:  K.I.M. controlling all on-board communications can be heard on the other devices, it sounds clearly damaged  
    
-**T**: Thomas tells Kimberly that he could not save her but feels like with a drift through space ahead having lost her might be the saddest prospect,   
+<s>**T**: Thomas tells Kimberly that he could not save her but feels like with a drift through space ahead having lost her might be the saddest prospect,   
 
-**K**: Kimberly understands, eventually giving him the order to go   
+<s>**K**: Kimberly understands, eventually giving him the order to go   
 
-(QT-event: blast off)
+<s>(QT-event: blast off)
