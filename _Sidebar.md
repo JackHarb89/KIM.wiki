@@ -1,4 +1,5 @@
-[Home](https://github.com/JackHarb89/KIM/wiki)
+[Home](https://github.com/JackHarb89/KIM/wiki)  
+[Table of Contents](https://github.com/JackHarb89/KIM/wiki/Table-of-Contents)
 ## 1.Vision
 1.1 [Vision Statement](https://github.com/JackHarb89/KIM/wiki/Vision#vision-statement)<br>
 1.2 [Facts](https://github.com/JackHarb89/KIM/wiki/Vision#facts)<br>
