@@ -2,12 +2,12 @@
 
 Mars Info  
   
-Mass: 639E21 kg (0.107 Earth mass)
-Mars Gravity:  3.711 m/s²
-Length of day: 1d 0h 40m
-Radius: 3,390 km
-Orbital period: 687 days
-Distance to Earth: 225,300,000 km
+Mass: 639E21 kg (0.107 Earth mass)  
+Mars Gravity:  3.711 m/s²  
+Length of day: 1d 0h 40m  
+Radius: 3,390 km  
+Orbital period: 687 days  
+Distance to Earth: 225,300,000 km  
 Moons: Phobos, Deimos 
 
 
