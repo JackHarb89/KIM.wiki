@@ -1,5 +1,16 @@
 ## World Lore  
 
+Mars Info  
+  
+Mass: 639E21 kg (0.107 Earth mass)
+Mars Gravity:  3.711 m/s²
+Length of day: 1d 0h 40m
+Radius: 3,390 km
+Orbital period: 687 days
+Distance to Earth: 225,300,000 km
+Moons: Phobos, Deimos 
+
+
 In the year 2060 Humankind has establish a presents on Mars. Building several research bases to conduct experiments on the viability of permanent human settlement. To support the growing infrastructure on the surface The government and its contracted corporations have also constructed an Orbiting Facility that supplies all the ground bases.   
   
 Mankind had to also develop new technologies to accomplish this feat. Such as A.I.s to assist Humans on long space journeys and on the surface of Mars.
