@@ -1,6 +1,6 @@
 ## World Lore  
 
-In year 2060 Humankind has establish a presents on Mars. Building several research bases to conduct experiments on the viability of human settlement. To support the growing infrastructure on the surface The government and its contracted corporations have also constructed an Orbiting Facility that supplies all the ground bases.  
+In the year 2060 Humankind has establish a presents on Mars. Building several research bases to conduct experiments on the viability of permanent human settlement. To support the growing infrastructure on the surface The government and its contracted corporations have also constructed an Orbiting Facility that supplies all the ground bases.   
   
 Mankind had to also develop new technologies to accomplish this feat. Such as A.I.s to assist Humans on long space journeys and on the surface of Mars.   
 
@@ -11,7 +11,7 @@ A.I.s have been created to perform analysis and compute the large amount of data
   
 <a href="https://www.youtube.com/watch?v=qMyv7qLNe6g&ab_channel=discovery110">Colonizing Mars</a>  
  
-Colonizing Mars has been a challenge due to the harsh surface conditions such as the atmosphere being non breathable and the lack of a magnetic field that leaves humans and equipment exposed to solar storms and radiation. This has beens solved by building bases partily underground and then covering them with a pressure dome to ensure that they are sealed.   
+Colonizing Mars has been a challenge due to the harsh surface conditions such as the atmosphere being non breathable and the lack of a magnetic field that leaves humans and equipment exposed to solar storms and radiation. This has been solved by building bases partially underground and then covering them with a pressure dome to ensure that they are sealed.   
  
      
 Sci Fi Science  
