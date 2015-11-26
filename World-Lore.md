@@ -3,7 +3,7 @@
 Mars Info  
   
 Mass: 639E21 kg (0.107 Earth mass)  
-Mars Gravity:  3.711 m/s²  
+Mars Gravity:  3.711 m/s² or 0.378 G-Force  
 Length of day: 1d 0h 40m  
 Radius: 3,390 km  
 Orbital period: 687 days  
