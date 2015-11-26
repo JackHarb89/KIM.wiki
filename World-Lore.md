@@ -4,7 +4,9 @@ In the year 2060 Humankind has establish a presents on Mars. Building several re
   
 Mankind had to also develop new technologies to accomplish this feat. Such as A.I.s to assist Humans on long space journeys and on the surface of Mars.
 
-Technology that is being used on these mission was build with a very robust and functional philosophy behind it resulting in all the equipment looking like they where build in the 70s 80s or in Soviet Russia. This has several reasons one making equipment easy to repair and re-purpose and tow giving the user simple and effective analog feedback resulting in better sanity amounts ground personal on long missions.   
+Technology that is being used on these mission was build with a very robust and functional philosophy behind it resulting in all the equipment looking like they where build in the 70s 80s or in Soviet Russia. This has several reasons one making equipment easy to repair and re-purpose and tow giving the user simple and effective analog feedback resulting in better sanity amounts ground personal on long missions.  
+  
+The goal of the mission conducted at   
 
 <a href="https://theconversation.com/your-questions-answered-on-artificial-intelligence-49645">AI</a>  
  
