@@ -1,6 +1,6 @@
 ## World Lore  
-  
-Most technologies are at the level of 70s 80s tek but Humankind has established several Mars Bases and has constructed an Orbiting Facility to support the growing infrastructure on the surface.  
+
+In year 2060 Humankind has establish a presents on Mars. Building several research bases to conduct experiments on the viability of human settlement. To support the growing infrastructure on the surface The government and its contracted corporations have also constructed an Orbiting Facility that supplies all the ground bases.  
   
 Mankind had to also develop new technologies to accomplish this feat. Such as A.I.s to assist Humans on long space journeys and on the surface of Mars.   
 
