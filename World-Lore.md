@@ -17,7 +17,7 @@ Mankind had to also develop new technologies to accomplish this feat. Such as A.
 
 Technology that is being used on these mission was build with a very robust and functional philosophy behind it resulting in all the equipment looking like they where build in the 70s 80s or in Soviet Russia. This has several reasons one making equipment easy to repair and re-purpose and tow giving the user simple and effective analog feedback resulting in better sanity amounts ground personal on long missions.  
   
-The goal of the mission conducted at Calypso Base is to study the long term effects on various flora to asses which plants are most suited form Mars colonization and or if gene manipulation is required. Standard mission duration is 6 years with resupplies scheduled every 4 months from orbit.      
+The goal of the mission conducted at Calypso Base is to study the long term effects on various flora to asses which plants are most suited for Mars colonization and or if gene manipulation is required. Standard mission duration is 6 years with resupplies scheduled every 4 months from orbit.      
 
 <a href="https://theconversation.com/your-questions-answered-on-artificial-intelligence-49645">AI</a>  
  
