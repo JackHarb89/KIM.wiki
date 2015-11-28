@@ -2,13 +2,15 @@
 
 Alien: Isolation  
 Aliens: Colonial Marines  
-Alien: 
+ 
 Aliens:
 Book of unwriten tales  
 The room (mobile game)  
 <a href="http://theportalwiki.com/wiki/Cores">Portal 1/2 AI cores</a>  
 System Shock 1 / 2 the Deterioration of the AI
 #Movies:  
+<a href="http://www.imdb.com/title/tt0078748/">Alien</a>  
+<a href="http://www.imdb.com/title/tt0090605//">Aliens</a> 
 <a href="http://www.imdb.com/title/tt3659388/">The Martian</a>  
 <a href="http://www.imdb.com/title/tt1182345/">Moon</a>  
 <a href="http://www.imdb.com/title/tt0062622/">2001: A Space Odyssey </a> 
