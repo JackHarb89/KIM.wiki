@@ -1,4 +1,4 @@
-#Welcome to the K.I.M. wiki!
+#Welcome to the K.I.M. Wiki!
  
 ##[Table of Contents](https://github.com/JackHarb89/KIM/wiki/Table-of-Contents)
  
