@@ -24,8 +24,13 @@ The tool board is a magnetic board that is used to effectively sorte tools but a
 Description  
 These containers contain chemicals that are used in a puzzle where the player has to administer a certain dosage of chemicals to prepare the plants for further mars adaptation.   
 ![](http://www.recreationalbarrelworks.com/30%20and%2060%20Litre%20Barrels.JPG)  
-
-
+  
+#####Asset: Plant_Container(s)   
+Description  
+These containers hold the plants and are used to move them about the base. The are Transparent but have a hard shell on the top and bottom. The are shaped like cubes and or rectangles.  
+![](http://www.container-gardening-for-you.com/images/plant-terrarium-ideas.jpg)  
+![](http://pamargames.com/wp-content/uploads/2015/10/2.jpg)  
+![](http://cornucopia3d.e-oncontent.com/storeItems/Objects/Miscellaneous/Sci-Fi/HiTec_Container_8_0_img.jpg) 
   
 #####Asset: Wrench  
 Description  
