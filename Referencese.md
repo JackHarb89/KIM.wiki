@@ -11,7 +11,7 @@ Asset: Power_Cable
   
 ###Storage  
   
-Asset: Power_Cable = [See Above](https://github.com/JackHarb89/KIM/wiki/Referencese/_edit#botanic-lab) 
+Asset: Power_Cable = [See Above](https://github.com/JackHarb89/KIM/wiki/Referencese#botanic-lab) 
   
 #Games:  
 
