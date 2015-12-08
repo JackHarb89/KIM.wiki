@@ -4,12 +4,12 @@
 
 ###Botanic Lab  
   
-Asset: Power_Cable  
+#####Asset: Power_Cable  
 ![](http://i.imgur.com/eCI7Ez1.png)  
 ![](http://i.imgur.com/zDo9v27.png)
   
   
-###Storage  
+#####Storage  
   
 Asset: Power_Cable = [See Above](https://github.com/JackHarb89/KIM/wiki/Referencese#botanic-lab) 
   
