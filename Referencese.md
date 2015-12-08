@@ -4,6 +4,11 @@
 
 ###Botanic Lab  
   
+#####Asset: Botanic_Lab_Workstation
+Description
+A workstation which facilitates many different functions such as conducting experiments on plants and also preparing them for adaptation to martian soil.  
+![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/med-lab-accessories.jpg)  
+  
 #####Asset: Power_Cable  
 Description  
 The Power Cable is used to fix the power problem in the server room. This cable is designed in a very similar way to the NASA cables used as reference images. It is made up of many sections of cable where an entire section can easily be replaced if something is broken. It has quick lock connectors such as the once used on a DisplayPort or HDMI cable to allow for sections to be replaced.   
@@ -39,7 +44,13 @@ The Wrench multi-tool is a tool with many different head pieces that can be exch
 
 #####Storage  
   
-Asset: Power_Cable = [See Above](https://github.com/JackHarb89/KIM/wiki/Referencese#asset-power_cable) 
+Asset: Power_Cable = [See Above](https://github.com/JackHarb89/KIM/wiki/Referencese#asset-power_cable)  
+  
+Asset: Storage_Boxes  
+Description  
+Futuristic boxes that are sturdy to survive routh environments and can be stacked in an integrated stacking system.  
+![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/warehouse-accessories.jpg)  
+![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/armoury-accessories.jpg)
   
 #Games:  
 
