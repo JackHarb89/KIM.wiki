@@ -44,13 +44,20 @@ The Wrench multi-tool is a tool with many different head pieces that can be exch
 
 #####Storage  
   
-Asset: Power_Cable = [See Above](https://github.com/JackHarb89/KIM/wiki/Referencese#asset-power_cable)  
+#####Asset: Power_Cable = [See Above](https://github.com/JackHarb89/KIM/wiki/Referencese#asset-power_cable)  
   
-Asset: Storage_Boxes  
+#####Asset: Storage_Boxes  
 Description  
 Futuristic boxes that are sturdy to survive routh environments and can be stacked in an integrated stacking system.  
 ![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/warehouse-accessories.jpg)  
-![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/armoury-accessories.jpg)
+![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/armoury-accessories.jpg)  
+  
+#####Workstation  
+  
+#####Asset: Workstation  
+Description  
+A PC workstation where Thomas takes care of documentation and monitoring of experiments but can also be used for entertainment and communication.  
+![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/comms-centre-accessories.jpg)  
   
 #Games:  
 
