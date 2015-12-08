@@ -13,7 +13,7 @@ The Power Cable is used to fix the power problem in the server room. This cable 
   
 #####Asset: Wrench  
 Description  
-The Wrench multi-tool is tool with many different heads that can be exchanged to for-fill different purposes.     
+The Wrench multi-tool is a tool with many different head pieces that can be exchanged to for-fill different purposes.     
 ![](http://i.imgur.com/VO7JCBz.jpg)
 
 #####Storage  
