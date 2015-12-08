@@ -18,7 +18,13 @@ The Hand Shovel is a Metal tool use in the Botanic Lab and Greenhouse sections o
 #####Asset: Tool_Board  
 Description  
 The tool board is a magnetic board that is used to effectively sorte tools but alsu give the user easy access to them.  
-![](http://www.blsmagnet.com/images/products/magnetic-accessories/tool-holder.jpg)
+![](http://www.blsmagnet.com/images/products/magnetic-accessories/tool-holder.jpg)  
+  
+#####Asset: Plastic_Container / Fertilizer_Container  
+Description  
+These containers contain chemicals that are used in a puzzle where the player has to administer a certain dosage of chemicals to prepare the plants for further mars adaptation.   
+![](http://www.recreationalbarrelworks.com/30%20and%2060%20Litre%20Barrels.JPG)  
+
 
   
 #####Asset: Wrench  
