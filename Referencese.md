@@ -14,7 +14,7 @@ The Power Cable is used to fix the power problem in the server room. This cable 
 #####Asset: Wrench  
 Description  
 The Wrench multi-tool is a Sci-Fi     
-![](http://i.imgur.com/HBBcBQx.png)
+![](http://i.imgur.com/VO7JCBz.jpg)
 
 #####Storage  
   
