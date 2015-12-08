@@ -9,6 +9,10 @@ Description
 The Power Cable is used to fix the power problem in the server room. This cable is designed in a very similar way to the NASA cables used as reference images. It is made up of many sections of cable where an entire section can easily be replaced if something is broken. It has quick lock connectors such as the once used on a DisplayPort or HDMI cable to allow for sections to be replaced.   
 ![](http://i.imgur.com/eCI7Ez1.png)  
 ![](http://i.imgur.com/zDo9v27.png)  
+  
+  
+#####Asset: Wrench  
+Description
 
 #####Storage  
   
