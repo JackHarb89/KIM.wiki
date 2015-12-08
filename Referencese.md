@@ -12,7 +12,8 @@ The Power Cable is used to fix the power problem in the server room. This cable 
   
   
 #####Asset: Wrench  
-Description
+Description  
+![](http://i.imgur.com/HBBcBQx.png)
 
 #####Storage  
   
