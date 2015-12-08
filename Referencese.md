@@ -10,6 +10,16 @@ The Power Cable is used to fix the power problem in the server room. This cable 
 ![](http://i.imgur.com/eCI7Ez1.png)  
 ![](http://i.imgur.com/zDo9v27.png)  
   
+#####Asset: Hand_Shovel  
+Description  
+The Hand Shovel is a Metal tool use in the Botanic Lab and Greenhouse sections of the base it is magnetic so it can be hang on the tool board.  
+![](http://ecx.images-amazon.com/images/I/41NAK8P46PL._SX300_.jpg)  
+  
+#####Asset: Tool_Board  
+Description  
+The tool board is a magnetic board that is used to effectively sorte tools but alsu give the user easy access to them.  
+![](http://www.blsmagnet.com/images/products/magnetic-accessories/tool-holder.jpg)
+
   
 #####Asset: Wrench  
 Description  
