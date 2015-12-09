@@ -61,6 +61,10 @@ The Fuse Box is used to restore power to the diffrent systems / base functionali
 ![](https://i.ytimg.com/vi/FoW4vXnkhJw/hqdefault.jpg)  
 ![](http://hughes-electrical.co.uk/wp-content/uploads/2011/10/Fuse-box2-704x528.jpg)  
   
+#####Asset: UV_Light  
+Description  
+![](http://5secondfixreviews.com/wp-content/uploads/2015/09/uv-light.jpg)  
+  
 #####Storage  
   
 #####Asset: Power_Cable = [See Above](https://github.com/JackHarb89/KIM/wiki/Referencese#asset-power_cable)  
