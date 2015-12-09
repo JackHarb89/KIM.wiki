@@ -46,8 +46,14 @@ This Tank holds the water that is used to water the plants via a irrigation syst
 #####Asset: Wrench  
 Description  
 The Wrench multi-tool is a tool with many different head pieces that can be exchanged to for-fill different purposes.     
-![](http://i.imgur.com/VO7JCBz.jpg)
-
+![](http://i.imgur.com/VO7JCBz.jpg)  
+  
+#####Asset: Fuse Box 
+Description  
+The Fuse Box is used to restore power to the diffrent systems / base functionalities (except K:I:M).   
+![](https://i.ytimg.com/vi/FoW4vXnkhJw/hqdefault.jpg)  
+![](http://hughes-electrical.co.uk/wp-content/uploads/2011/10/Fuse-box2-704x528.jpg)  
+  
 #####Storage  
   
 #####Asset: Power_Cable = [See Above](https://github.com/JackHarb89/KIM/wiki/Referencese#asset-power_cable)  
