@@ -28,7 +28,9 @@ The tool board is a magnetic board that is used to effectively sorte tools but a
   
 #####Asset: Plastic_Container / Fertilizer_Container  
 Description  
-These containers contain chemicals that are used in a puzzle where the player has to administer a certain dosage of chemicals to prepare the plants for further mars adaptation.   
+These Metal containers contain chemicals that are used in a puzzle where the player has to administer a certain dosage of chemicals to prepare the plants for further mars adaptation.  
+![](http://i.imgur.com/VnI3cq9.jpg)  
+![](http://i1117.photobucket.com/albums/k582/candystripes05/polycount/wip01_zpsiravbfii.jpg)  
 ![](http://www.recreationalbarrelworks.com/30%20and%2060%20Litre%20Barrels.JPG)  
   
 #####Asset: Plant_Container(s)   
