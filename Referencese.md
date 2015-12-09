@@ -46,10 +46,14 @@ This Tank holds the water that is used to water the plants via a irrigation syst
 ![](http://i00.i.aliimg.com/img/pb/768/651/705/705651768_281.jpg)  
 ![](http://www.collectspace.com/images/news-081715a-lg.jpg)  
   
+#####Asset: Multi-Tool  
+Description  
+The multi-tool is a tool with many different head pieces that can be exchanged to for-fill different purposes.     
+![](http://i.imgur.com/VO7JCBz.jpg)  
+  
 #####Asset: Wrench  
 Description  
-The Wrench multi-tool is a tool with many different head pieces that can be exchanged to for-fill different purposes.     
-![](http://i.imgur.com/VO7JCBz.jpg)  
+![](http://toolguyd.com/blog/wp-content/uploads/2012/03/Wera-Joker-Wrench.jpg)  
   
 #####Asset: Fuse Box 
 Description  
