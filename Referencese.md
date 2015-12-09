@@ -40,6 +40,7 @@ These containers hold the plants and are used to move them about the base. The a
 #####Asset: Water_Tank  
 Description  
 This Tank holds the water that is used to water the plants via a irrigation systems that is liked to the Plant Containers by piping.  
+![](http://i00.i.aliimg.com/img/pb/768/651/705/705651768_281.jpg)  
   
 #####Asset: Wrench  
 Description  
