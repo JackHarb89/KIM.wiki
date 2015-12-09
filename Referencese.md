@@ -50,7 +50,7 @@ The Wrench multi-tool is a tool with many different head pieces that can be exch
   
 #####Asset: Fuse Box 
 Description  
-The Fuse Box is used to restore power to the diffrent systems / base functionalities (except K:I:M).   
+The Fuse Box is used to restore power to the diffrent systems / base functionalities (except K:I:M).  
 ![](https://i.ytimg.com/vi/FoW4vXnkhJw/hqdefault.jpg)  
 ![](http://hughes-electrical.co.uk/wp-content/uploads/2011/10/Fuse-box2-704x528.jpg)  
   
