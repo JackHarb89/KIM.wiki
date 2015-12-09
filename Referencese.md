@@ -8,7 +8,7 @@
 Description
 A workstation which facilitates many different functions such as conducting experiments on plants and also preparing them for adaptation to martian soil.  
 ![](http://i.imgur.com/Nqil9U2.png)  
-![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/med-lab-accessories.jpg)  
+![](http://i.imgur.com/CXxyky7.png)  
   
 #####Asset: Power_Cable  
 Description  
