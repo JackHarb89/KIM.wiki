@@ -43,6 +43,12 @@ These containers hold the plants and are used to move them about the base. The a
 ![](http://pamargames.com/wp-content/uploads/2015/10/2.jpg)  
 ![](http://cornucopia3d.e-oncontent.com/storeItems/Objects/Miscellaneous/Sci-Fi/HiTec_Container_8_0_img.jpg)  
   
+#####Asset: Plant_Container_Docking_Station  
+Description  
+The Plant Containers can be inserted in to the docking stations so that they are secure for any experiments or maintenance that is conduced in the botanic lab.  
+![](http://www.longolabs.com/wp-content/uploads/2010/03/stjohn02.jpg)  
+![](http://static.rapidonline.com/catalogueimages/Module/M072650P01WL.jpg)  
+  
 #####Asset: Water_Tank  
 Description  
 This Tank holds the water that is used to water the plants via a irrigation systems that is liked to the Plant Containers by piping.  
