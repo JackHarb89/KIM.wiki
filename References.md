@@ -77,6 +77,9 @@ The UV Lights are situated inside each plant container.
   
 #####Storage  
   
+#####Asset: Storage_Shelves  
+![]( http://www.northerntool.com/images/product/2000x2000/230/23034_2000x2000.jpg)  
+  
 #####Asset: Power_Cable = [See Above](https://github.com/JackHarb89/KIM/wiki/Referencese#asset-power_cable)  
   
 #####Asset: Storage_Boxes  
