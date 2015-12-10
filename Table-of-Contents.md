@@ -1,4 +1,5 @@
-##[Home](https://github.com/JackHarb89/KIM/wiki)
+[Home](https://github.com/JackHarb89/KIM/wiki)  
+  
 ## 1.Vision
 1.1 [Vision Statement](https://github.com/JackHarb89/KIM/wiki/Vision#vision-statement)<br>
 1.2 [Facts](https://github.com/JackHarb89/KIM/wiki/Vision#facts)<br>
@@ -6,7 +7,7 @@
 1.4 [Unique Selling Points](https://github.com/JackHarb89/KIM/wiki/Vision#unique-selling-points) <br> 
 
 ## 2.Story
-2.1 [Story Outline](https://github.com/JackHarb89/KIM/wiki/Story-Synopsis)<br>
+2.1 [Story Synopsis/Outline](https://github.com/JackHarb89/KIM/wiki/Story-Synopsis)<br>
 2.2 [Plot](https://github.com/JackHarb89/KIM/wiki/Plot#plot)<br>
 2.3 [Character](https://github.com/JackHarb89/KIM/wiki/Character#3-character) <br> 
 2.4 [Story Seg List](https://github.com/JackHarb89/KIM/wiki/Story-Seg-List#story-seg-list)<br>
@@ -21,11 +22,11 @@
 ## 4. Art
 4.1 [Artbible](https://github.com/JackHarb89/KIM/wiki/Art-Bible#art-bible-kim)   
 4.2 [Assetlist](https://github.com/JackHarb89/KIM/wiki/Asset-List)  
-4.3 [Referencese](https://github.com/JackHarb89/KIM/wiki/Referencese)  
+4.3 [References](https://github.com/JackHarb89/KIM/wiki/References) 
 
 ## 5. PRODUCTION
 5.1 [Team Calendar ](https://calendar.google.com/calendar/embed?src=064hpb395u8d6ibicdmhs96fbg%40group.calendar.google.com&ctz=Europe/Berlin)<br>
-5.2 [K.I.M. - KANBAN](https://docs.google.com/spreadsheets/d/1k9SB13GjNCl7AblW7gg5E9Vgz5MkbMnWBN_2V56IoUw/edit#gid=0)<br>
+5.2 [K.I.M. - KANBAN](https://docs.google.com/spreadsheets/d/1mNByguhNboGBA9yFFL1udHu0OAC2BEAFQizd5x5kA3M/edit?usp=sharing)<br>
 5.3 [K.I.M. - Product Backlog ](https://docs.google.com/spreadsheets/d/1A-OCiYs4ibWBDf-V4LJ_ADd07VlgqLwQAz2U0oKSoh0/edit?usp=drive_web)  <br>
 5.4 [Meeting-Summery](https://github.com/JackHarb89/KIM/wiki/Meeting---Summery) <br>
 
