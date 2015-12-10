@@ -63,6 +63,7 @@ The Fuse Box is used to restore power to the diffrent systems / base functionali
   
 #####Asset: UV_Light  
 Description  
+The UV Lights are situated inside each plant container. 
 ![](http://5secondfixreviews.com/wp-content/uploads/2015/09/uv-light.jpg)  
   
 #####Storage  
