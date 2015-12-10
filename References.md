@@ -1,7 +1,10 @@
 #Assets References:  
   
-##Rooms Used: Botanic Lab / Storage 
-
+##Rooms Used: Botanic Lab / Storage / Server A.I.  
+  
+###Server  
+![](http://i.imgur.com/D1cwRQn.png)  
+  
 ###Botanic Lab  
   
 #####Asset: Botanic_Lab_Workstation
