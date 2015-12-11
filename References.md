@@ -96,7 +96,7 @@ Description
 #####Asset: Sponge  
 Description  
 The size of the Sponge is equivalent to the size of the Air Filtration System filter.    
-![](http://www.howtocleanstuff.net/wp-content/uploads/sponge.jpg) 
+![](http://e.fastcompany.net/multisite_files/fastcompany/imagecache/1280/poster/2014/01/3025721-poster-p-sponge.jpg) 
   
 #####Workstation  
   
