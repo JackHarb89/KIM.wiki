@@ -15,7 +15,8 @@
 ## 3.Gameplay
 3.1 [Interface Images](https://github.com/JackHarb89/KIM/wiki/Interface-Images#interace-images)      
 3.2 [Controlls](https://github.com/JackHarb89/KIM/wiki/Controlls#controlls)  
-3.3 [Calypso Base Overview](https://github.com/JackHarb89/KIM/wiki/Calypso-Base-Overview)   
+3.3 [Calypso Base Overview](https://github.com/JackHarb89/KIM/wiki/Calypso-Base-Overview)  
+3.4 [Step-By-Step-Puzzle-Layout ](https://github.com/JackHarb89/KIM/wiki/Step-By-Step-Puzzle-Layout)   
 
 
 ## 4. Art
