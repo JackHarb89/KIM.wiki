@@ -10,7 +10,7 @@
 2.1 [Story Synopsis/Outline](https://github.com/JackHarb89/KIM/wiki/Story-Synopsis)<br>
 2.2 [Plot](https://github.com/JackHarb89/KIM/wiki/Plot#plot)<br>
 2.3 [Character](https://github.com/JackHarb89/KIM/wiki/Character#3-character)<br>  
-2.4 [World Lore](https://github.com/JackHarb89/KIM/wiki/World-Lore)<br>
+2.4 [World Lore](https://github.com/JackHarb89/KIM/wiki/World-Lore) <br>
 
 ## 3.Gameplay
 3.1 [Interface Images](https://github.com/JackHarb89/KIM/wiki/Interface-Images#interace-images)      
