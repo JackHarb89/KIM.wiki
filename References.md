@@ -88,6 +88,16 @@ Futuristic boxes that are sturdy to survive routh environments and can be stacke
 ![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/warehouse-accessories.jpg)  
 ![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/armoury-accessories.jpg)  
   
+#####Asset: Air_Filtration_System / Vent   
+Description  
+![](http://i.imgur.com/SsPHIma.jpg)  
+![](http://i.imgur.com/nmXBFot.jpg)  
+  
+#####Asset: Sponge  
+Description  
+The size of the Sponge is equivalent to the size of the Air Filtration System filter.    
+![](http://www.howtocleanstuff.net/wp-content/uploads/sponge.jpg) 
+  
 #####Workstation  
   
 #####Asset: Workstation  
