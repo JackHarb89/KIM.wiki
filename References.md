@@ -89,6 +89,10 @@ Futuristic boxes that are sturdy to survive routh environments and can be stacke
 ![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/warehouse-accessories.jpg)  
 ![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/armoury-accessories.jpg)  
   
+#####Asset: Fan belt, "Getriebe Staubentlüfter"
+![](http://i.imgur.com/luWSqS7.png)
+
+
 #####Asset: Air_Filtration_System / Vent   
 Description  
 ![](http://i.imgur.com/SsPHIma.jpg)  
