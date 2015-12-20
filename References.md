@@ -103,6 +103,8 @@ Futuristic boxes that are sturdy to survive routh environments and can be stacke
 #####Asset: Fan belt, "Getriebe Staubentlüfter"
 ![](http://i.imgur.com/luWSqS7.png)
 
+#####Asset: Oil bottle
+![](http://i.imgur.com/wOcM9oQ.jpg)
 
 #####Asset: Air_Filtration_System / Vent   
 Description  
