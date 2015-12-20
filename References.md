@@ -104,7 +104,8 @@ The size of the Sponge is equivalent to the size of the Air Filtration System fi
 #####Asset: Workstation  
 Description  
 A PC workstation where Thomas takes care of documentation and monitoring of experiments but can also be used for entertainment and communication.  
-![](http://www.spartangames.co.uk/wp/wp/wp-content/spartanimg/comms-centre-accessories.jpg)
+![](http://i.imgur.com/s9AzmX6.jpg)  
+![](http://i.imgur.com/LaS0KRI.jpg)
 
 ##Asset Placement  
 ![](http://i.imgur.com/fXZlzEz.jpg)  
