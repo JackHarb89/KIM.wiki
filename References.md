@@ -55,6 +55,12 @@ Description
 This Tank holds the water that is used to water the plants via a irrigation systems that is liked to the Plant Containers by piping.  
 ![](http://i00.i.aliimg.com/img/pb/768/651/705/705651768_281.jpg)  
 ![](http://www.collectspace.com/images/news-081715a-lg.jpg)  
+
+#####Asset: Ventil
+Description  
+The ventil is setted on the water tank.
+![](http://i.imgur.com/fjfGWFe.jpg)
+
   
 #####Asset: Multi-Tool  
 Description  
