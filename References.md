@@ -14,6 +14,11 @@ A workstation which facilitates many different functions such as conducting expe
 ![](http://i.imgur.com/oejWmDW.jpg)
 ![](http://i.imgur.com/CXxyky7.png) 
   
+#####Asset: "Arbeitsmatte"  
+![](http://i.imgur.com/mq2SlLk.jpg)
+![](http://i.imgur.com/ju9NBmS.jpg)
+
+
 #####Asset: Power_Cable  
 Description  
 The Power Cable is used to fix the power problem in the server room. This cable is designed in a very similar way to the NASA cables used as reference images. It is made up of many sections of cable where an entire section can easily be replaced if something is broken. It has quick lock connectors such as the once used on a DisplayPort or HDMI cable to allow for sections to be replaced.   
