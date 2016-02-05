@@ -1,1 +1,1 @@
-##Story was caned
+##Story was kicked
