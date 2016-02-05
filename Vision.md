@@ -16,7 +16,7 @@ Perspective:...............First Person
 
 Engine:.......................Unreal Engine 4  
 
-Session Duration:......15 minutes  
+Session Duration:......10 minutes  
 
 ## Three Minutes of Gameplay
 
